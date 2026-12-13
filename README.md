@@ -1,0 +1,54 @@
+# VRChat Avatar Workshop
+
+**Make one change to an avatar. Know what else it affects. Prove you can undo it.**
+
+![Workshop drawing of a jacket, its articulated cord and a matching visibility toggle](art/workshop.svg)
+
+A field guide and agent skill pack for people working on VRChat avatars in Unity. Start with a handmade rig, a licensed base, a standalone accessory or an existing project. No particular skeleton, mesh name, shader, processor or AI subscription is required.
+
+[First toggle tutorial](docs/first-toggle.md) · [Connect your tools](docs/setup.md) · [Troubleshooting](docs/field-notes.md) · [Agent instructions](WORKSHOP.md)
+
+## Start in five minutes
+
+1. Download the Workshop ZIP from **Releases** or use **Code → Download ZIP**. Extract it **outside** the Unity project. This is not a `.unitypackage`.
+2. Make a restorable copy of your project. Open the copy, select the avatar root in the Hierarchy and check its descriptor. If you're starting from scratch, follow [VRChat's first avatar guide](https://creators.vrchat.com/avatars/creating-your-first-avatar/) first.
+3. **Working by hand?** Try [a visibility toggle using a cube](docs/first-toggle.md). It requires no purchased asset, plug-in or AI. **Using an agent?** Give it the folder and the prompt below. For automatic skill discovery, follow the [host setup](docs/setup.md#load-the-skills).
+4. Copy the [brief](templates/brief.md) and [test card](templates/test-card.md) into your private workspace. See the [completed example](examples/lantern.md) for what to record. Keep the public kit separate from your avatar.
+
+> Read WORKSHOP.md in the kit. Inspect only the selected avatar. Identify its rig, target platform and menu builders. Pick one existing accessory and trace what controls its visibility and physics. If you cannot inspect it, tell me what to check. Show me a reversible plan and one test that could disprove it. Don't edit, install, upload or send files anywhere.
+
+## Recommended tools
+
+Model Context Protocol (MCP) connects an assistant to a running app. The app plug-in and the MCP client entry are **two separate installations**. Start with Unity. Add the other bridges only when you need them.
+
+| Job | Recommended connection | First read-only check |
+| --- | --- | --- |
+| Inspect the avatar and test animations | [Unity + TunaSync MCP](docs/setup.md#unity-and-tunasync) · [upstream](https://github.com/TunaSync-Studio/UnityMCP-VCC) | Confirm the exact project, active scene and selection. |
+| Fit clothing, paint weights and edit shape keys | [Blender + MCP for Blender](docs/setup.md#blender-and-mcp-for-blender) · [upstream](https://github.com/ahujasid/mcp-for-blender) | List objects in a scratch scene and identify a renamed cube. |
+| Recolor textures without flattening masks | [GIMP + GIMP MCP](docs/setup.md#gimp-and-gimp-mcp) · [upstream](https://github.com/gimp-mcp/gimp-mcp) | Read the size and layers of a blank test image. |
+
+The [configuration example](examples/mcp.json) includes pinned launch commands, not credentials. Read the [setup guide](docs/setup.md) before enabling anything. These community tools can run code or change files. A local connection does **not** make a cloud assistant private. Test with disposable content first.
+
+## Pick the problem you have
+
+| Symptom or goal | Start here |
+| --- | --- |
+| Several avatars share the same scene or assets | [Identify the target and owners](skills/vaw-preflight/SKILL.md) |
+| An outfit fits in Edit Mode but shifts when you press Play | [Outfits and accessories](skills/vaw-outfits/SKILL.md) |
+| A sleeve clips halfway through a slider | [Mesh, weights and shape keys](skills/vaw-mesh/SKILL.md) |
+| A recolor lost transparency or resets at runtime | [Textures and materials](skills/vaw-surfaces/SKILL.md) |
+| A toggle sticks or the menu is hard to navigate | [Expressions and animations](skills/vaw-controls/SKILL.md) |
+| A hand gesture overrides face tracking | [Tracking and lip sync](skills/vaw-face/SKILL.md) |
+| Cloth floats, hair catches or a touch target misses | [PhysBones and contacts](skills/vaw-dynamics/SKILL.md) |
+| Reduce cost without losing a feature | [Performance triage](skills/vaw-performance/SKILL.md) |
+| Check the result before you share it | [Verification](skills/vaw-verify/SKILL.md) |
+
+## Optional Unity inspection tool
+
+Copy [AvatarWorkshop.cs](tools/Editor/AvatarWorkshop.cs) into `Assets/Editor/` in a **copy** of an Avatars SDK project. Select one scene root with a VRC Avatar Descriptor. Choose **Tools → Avatar Workshop → Inspect Selected Root**. The report goes to the Unity Console. It includes inactive children and flags missing references and expression-menu issues. No bridge is needed. See [what it checks and what it cannot prove](docs/review.md).
+
+## What stays yours
+
+The kit contains no avatar assets, vendor packages, bridge binaries, account settings or upload automation. It does not choose a license for your artwork. Check the terms for each base, texture, accessory and tool before sharing or sending material to a service. You control publishing in the VRChat SDK.
+
+Independent community project, not affiliated with VRChat. The idea of packaging creative workflows as portable skills was inspired by the [Agentic VRChat World Development Kit](https://github.com/tsuseki/Agentic-VRChat-World-Development-Kit). This is a separate implementation for avatars. [License](LICENSE).
