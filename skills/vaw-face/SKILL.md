@@ -27,6 +27,8 @@ A menu label such as **Expressions Off** is not proof. Verify the parameter reac
 
 ## Check speech
 
+On a new or reimported Humanoid FBX, check **Rig → Configure → Mapping → Head → Jaw**. If Unity mapped a hair or accessory bone, clear the slot, not the bone. Leave it empty for a blendshape-only face with no jaw driver. [VRChat's Jaw Flap Bone mode](https://creators.vrchat.com/avatars/creating-your-first-avatar/) needs the actual jaw. Verify the descriptor and any intentional jaw animation before changing the mapping. Apply, reopen and test that speech doesn't drive the hair.
+
 If the descriptor uses visemes, step through each mapped key including silence and rounded vowel shapes. Test speech while blinking, smiling and changing gestures. Confirm lip sync on a device **without** face tracking. If another system owns the jaw, test that path instead. Include mouth-interior pieces and their material assignments in side views.
 
 Record which inputs were simulated. Only report hardware or network verification when observed with that hardware or a consenting observer.

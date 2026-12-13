@@ -39,6 +39,8 @@ The [configuration example](examples/mcp.json) includes pinned launch commands, 
 
 Follow the [prefab-safe FBX checklist](skills/vaw-mesh/references/fbx-reimport.md) before touching the working project. If the FBX belongs to a vendor or another avatar uses it, start with a private copy instead.
 
+On a new or reimported Humanoid rig, check **Head → Jaw** even if Unity reports a valid mapping. Clear accidental hair assignments, but keep a real jaw used by **Jaw Flap Bone**.
+
 ## Pick the problem you have
 
 | Symptom or goal | Start here |

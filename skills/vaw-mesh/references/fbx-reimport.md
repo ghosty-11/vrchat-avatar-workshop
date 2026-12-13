@@ -38,6 +38,19 @@ If you have an Editor tool, compare the GUID and local file ID of each reference
 
 ## 4. Verify the existing instance
 
+### Check the Humanoid Jaw slot on first import and reimport
+
+A green check in Unity means it found the required bones. It does not prove that **Jaw** points to the right transform. Skip this check for Generic rigs.
+
+1. Select the FBX in the Project window. For a Humanoid rig, open **Rig → Configure → Mapping → Head** and inspect **Jaw**. If the rig uses **Copy From Other Avatar**, inspect the source Avatar mapping. Check its other users before changing it.
+2. Select the assigned transform and follow its hierarchy. Check what it actually deforms. If Unity chose a hair strand, tongue or accessory, clear the **Jaw** slot to **None**. Do not delete, rename or reparent the bone.
+3. Check **VRC Avatar Descriptor → LipSync** and any facial animation or tracking setup. For blendshape-driven speech with no jaw-bone consumer, leave the slot empty. For **Jaw Flap Bone**, map the actual jaw and check the descriptor's bone assignment. If it is missing, stop and resolve the rig or choose a supported alternative with the creator. Preserve intentional jaw drivers.
+4. Choose **Apply**, then **Done**. Reopen the mapping after import. Test speech, silence and head turns with tracking off and on where available. Confirm that speaking moves the mouth, not the hair.
+
+See [Unity's Humanoid configuration guide](https://docs.unity3d.com/2022.3/Documentation/Manual/ConfiguringtheAvatar.html) and [VRChat's lip sync modes](https://creators.vrchat.com/avatars/creating-your-first-avatar/).
+
+### Check the prefab
+
 - Check the Console and the prefab's Overrides list before saving anything. Look for lost overrides, unexpected new children, missing references and a mesh that resolves to the wrong sub-asset. Check other consumers too.
 - Confirm rig mapping, root bone, renderer bones, bounds in motion, material order and externally assigned materials. Test a bend and a twist. A stationary mesh can look correct with the wrong bind poses.
 - Test each affected blendshape at zero, halfway and full. Check names **and order** where consumers use indices. Test speech, blink, relevant toggles, sockets and simulated chains. Recheck animated transform paths after processing.
