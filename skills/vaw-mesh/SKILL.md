@@ -1,11 +1,13 @@
 ---
 name: vaw-mesh
-description: "Use for VRChat mesh work in Blender: weight painting, clipping, normals, UVs and shape keys. Not for Unity-only material or menu work."
+description: "Use for VRChat mesh work in Blender, including weight painting, clipping, shape keys, UVs, normals and FBX reimport without breaking Unity prefab bindings. Not for Unity-only material or menu work."
 ---
 
 # Preserve deformation through Blender and Unity
 
 Work only on a licensed duplicate. Prefer the actual authoring file and its export recipe. If the effective Unity mesh is the product of a merge, find the contributing sources first. Do not overwrite an FBX with a processed mesh.
+
+**Before exporting over an existing Unity asset**, follow the [FBX replacement and recovery checklist](references/fbx-reimport.md). Confirm the renderer actually uses that asset. Preserve the existing prefab, the FBX path and its `.meta` file. A successful import at a different path does not prove that the original references survive. Stop on unplanned hierarchy changes or missing overrides.
 
 ## Establish a control
 

@@ -6,6 +6,8 @@
 
 A field guide and agent skill pack for creating, customizing and optimizing VRChat avatars across Blender, GIMP and Unity. Start with a handmade rig, a licensed base, a standalone accessory or an existing project. No particular skeleton, mesh name, shader, processor or AI subscription is required.
 
+Created by [@ghosty-11](https://github.com/ghosty-11).
+
 [First toggle tutorial](docs/first-toggle.md) · [Connect your tools](docs/setup.md) · [Troubleshooting](docs/field-notes.md) · [Agent instructions](WORKSHOP.md)
 
 ## Start in five minutes
@@ -30,6 +32,12 @@ Model Context Protocol (MCP) connects an assistant to a running app. The app plu
 The [configuration example](examples/mcp.json) includes pinned launch commands, not credentials. Read the [setup guide](docs/setup.md) before enabling anything. These community tools can run code or change files. A local connection does **not** make a cloud assistant private. Test with disposable content first.
 
 **Optional: [Codex for texture generation](docs/setup.md#codex-for-texture-generation).** Use built-in image generation to draft fabric patterns, decals or surface tiles. Try the same woven swatch on an avatar jacket and a world’s sofa. Finish seams and masks in GIMP, then check the fit in Blender and Unity. No extra MCP server is needed.
+
+## Before replacing an FBX
+
+**Keep the Unity prefab and its overrides.** Export from Blender to a staging folder first. Rehearse the replacement at the same path in a disposable copy of the project. Replace only the FBX, never its `.meta` file. Keeping the asset ID is necessary, but Unity also needs the correct meshes, bones and animation paths inside the model.
+
+Follow the [prefab-safe FBX checklist](skills/vaw-mesh/references/fbx-reimport.md) before touching the working project. If the FBX belongs to a vendor or another avatar uses it, start with a private copy instead.
 
 ## Pick the problem you have
 

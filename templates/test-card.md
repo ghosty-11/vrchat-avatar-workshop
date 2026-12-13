@@ -9,6 +9,8 @@ Use one card per target and revision. Record **pass**, **fail**, **not run** or 
 | Check | Before | After | Evidence or gap |
 | --- | --- | --- | --- |
 | Authored source and other consumers | | | |
+| FBX replacement rehearsed at the same path in a project copy; original `.meta`, asset ID and referenced sub-assets checked | | | |
+| Existing prefab overrides, renderer assignments, bone paths, material order and animated blendshapes survive reimport | | | |
 | Generated hierarchy and bindings | | | |
 | Cold start, reset and saved-state reload | | | |
 | Off → on → off and interruption halfway | | | |
