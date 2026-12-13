@@ -86,6 +86,49 @@ npx -y tunasync-unity-mcp@2.6.10 doctor
 4. Register the `gimp` entry. Ask for `check_server`, then have the assistant report the open image dimensions and layer names. Confirm `128 × 128` and `Swatch`. Only use `get_state_snapshot` on content you may share. If the menu is missing after an upgrade, check the active profile again.
 5. Save layered edits as a private XCF. Export a separate texture for Unity. Compare its alpha with the source before changing material assignments.
 
+## Codex for texture generation
+
+Use [Codex CLI](https://github.com/openai/codex) as an optional image source for both avatars and worlds. Its [built-in image tool](https://github.com/openai/codex/blob/main/codex-rs/skills/src/assets/samples/imagegen/SKILL.md) can generate a swatch from text or edit an approved reference. It is not an MCP server. You can also start with an image you made yourself.
+
+### Set up and check access
+
+1. If you already have Codex, skip installation. Otherwise, install it with npm from [Node.js](https://nodejs.org/en/download) or use the installation options in the Codex CLI guide.
+
+   ```sh
+   npm install -g @openai/codex
+   ```
+
+2. In an empty scratch folder outside your projects, run the following command and choose **Sign in with ChatGPT**. Complete sign-in yourself.
+
+   ```sh
+   codex login
+   ```
+
+3. Check the [sign-in method](https://developers.openai.com/codex/auth). For this workflow, expect `Logged in using ChatGPT`. If it reports API-key authentication, stop before generating.
+
+   ```sh
+   codex login status
+   ```
+
+4. Start an interactive session in the scratch folder. Check your plan and available usage before requesting an image. Sign-in alone does not prove image access. The built-in route doesn't require an API key. If the tool is unavailable, authentication fails or you hit a limit, stop rather than switching to a separately billed API.
+
+   ```sh
+   codex
+   ```
+
+### Try one swatch on two surfaces
+
+Start with text alone. Don't attach purchased texture sheets, private UV layouts or project screenshots unless you have permission to send them to the provider. Keep editor bridges disconnected for this test.
+
+> Use the built-in image_gen tool once. Generate a square, tileable navy twill base-color swatch with a fine diagonal weave. Fill the image edge to edge. Use even lighting with no folds, shadows, highlights, labels or borders. Give me the output path. If the tool is unavailable, stop. Do not call a paid API or edit my project.
+
+Open the result and check its actual dimensions and format. Keep the original and export an approved copy as a PNG. A description or a successful command without a usable image is not a pass.
+
+- **Avatar jacket:** In GIMP, clip the weave to a copy of the garment’s color layer. Preserve the original alpha and packed masks. In Blender, check the weave direction across UV seams and a bent elbow. In Unity, compare the [material at several distances](../skills/vaw-surfaces/SKILL.md).
+- **World sofa:** Arrange four copies in a 2 × 2 grid. Repair visible joins in GIMP before importing. In Unity, use Repeat wrapping on a test material and adjust the tiling to match the scale of the upholstery. Check for obvious repeats from across the room.
+
+Treat the swatch as color, not a finished normal, roughness or occlusion map. Keep those data maps separate. If another assistant manages the workflow, give it only the approved export, not your Codex credentials or session files.
+
 ## Disconnect or remove
 
 Stop the app-side server with its own controls or close the scratch app. Disable TunaSync in its Creator Console. Remove only the client entries and copied skill folders you added. If removing a Unity package, use the original manager on a closed project and review the proposed changes. Removing the client entry alone does not remove a plug-in or change earlier file edits.

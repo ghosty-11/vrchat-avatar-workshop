@@ -29,6 +29,8 @@ Model Context Protocol (MCP) connects an assistant to a running app. The app plu
 
 The [configuration example](examples/mcp.json) includes pinned launch commands, not credentials. Read the [setup guide](docs/setup.md) before enabling anything. These community tools can run code or change files. A local connection does **not** make a cloud assistant private. Test with disposable content first.
 
+**Optional: [Codex for texture generation](docs/setup.md#codex-for-texture-generation).** Use built-in image generation to draft fabric patterns, decals or surface tiles. Try the same woven swatch on an avatar jacket and a world’s sofa. Finish seams and masks in GIMP, then check the fit in Blender and Unity. No extra MCP server is needed.
+
 ## Pick the problem you have
 
 | Symptom or goal | Start here |
