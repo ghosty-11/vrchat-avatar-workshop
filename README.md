@@ -4,7 +4,7 @@
 
 ![Workshop drawing of a jacket, its articulated cord and a matching visibility toggle](art/workshop.svg)
 
-A field guide and agent skill pack for people working on VRChat avatars in Unity. Start with a handmade rig, a licensed base, a standalone accessory or an existing project. No particular skeleton, mesh name, shader, processor or AI subscription is required.
+A field guide and agent skill pack for creating, customizing and optimizing VRChat avatars across Blender, GIMP and Unity. Start with a handmade rig, a licensed base, a standalone accessory or an existing project. No particular skeleton, mesh name, shader, processor or AI subscription is required.
 
 [First toggle tutorial](docs/first-toggle.md) · [Connect your tools](docs/setup.md) · [Troubleshooting](docs/field-notes.md) · [Agent instructions](WORKSHOP.md)
 
