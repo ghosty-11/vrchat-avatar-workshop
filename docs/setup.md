@@ -16,7 +16,7 @@ Workspace/
 ```
 
 - **Any assistant that reads files:** give it read access to the kit. Start with [WORKSHOP.md](../WORKSHOP.md). Point it at one skill and one private brief. If it cannot access files, paste the relevant guide with a redacted description. Never assume a chat can see your project.
-- **Agent Skills clients:** follow the client's project-local skill instructions. Copy the individual `vaw-…` folders from `skills/` into its skills directory, not the outer `skills` folder. Each folder contains one [Agent Skills](https://agentskills.io/specification) entry point. Don't replace an existing folder. Keep the kit nearby for guides and templates.
+- **Agent Skills clients:** follow the client's project-local skill instructions. Copy the individual `vaw-…` folders from `skills/` (`vaw-preflight`, `vaw-chibi-character`, `vaw-anime-hair`, `vaw-outfits`, `vaw-mesh`, `vaw-surfaces`, `vaw-controls`, `vaw-face`, `vaw-dynamics`, `vaw-performance`, `vaw-verify`) into its skills directory, not the outer `skills` folder. Each folder contains one [Agent Skills](https://agentskills.io/specification) entry point. Don't replace an existing folder. Keep the kit nearby for guides and templates.
 - **oh-my-pi:** in your workspace, create `.omp/skills/` if needed and copy the individual skill folders there. Start a fresh session in that workspace. Run `omp read skill://vaw-preflight` from the same directory. Check that the returned skill path resolves to the intended copy. Don't replace your entire `.omp` directory.
 
 Ask “Which guide would you use to diagnose a sleeve that clips only at half bend? Don't edit.” Expect a fit-versus-weights check, not an installer or upload. If the client fails to discover the skill, open [the mesh guide](../skills/vaw-mesh/SKILL.md) directly. Skills are instructions, not access controls.
@@ -48,7 +48,7 @@ npx -y tunasync-unity-mcp@2.6.10 doctor
 
 ## Blender and MCP for Blender
 
-**Use for:** custom geometry, weights, UVs and shape keys. This recipe targets the [community MCP for Blender](https://github.com/ahujasid/mcp-for-blender), not a different server with a similar name. If your installation uses [Blender Lab's tools](https://projects.blender.org/lab/blender_mcp/raw/branch/main/readme_tools.rst), use `get_blendfile_summary_datablocks` there instead of installing another add-on.
+**Use for:** custom geometry, weights, UVs, shape keys, [chibi character creation](../skills/vaw-chibi-character/SKILL.md) and [anime hair](../skills/vaw-anime-hair/SKILL.md). This recipe targets the [community MCP for Blender](https://github.com/ahujasid/mcp-for-blender), not a different server with a similar name. If your installation uses [Blender Lab's tools](https://projects.blender.org/lab/blender_mcp/raw/branch/main/readme_tools.rst), use `get_blendfile_summary_datablocks` there instead of installing another add-on.
 
 1. Install Blender and [uv](https://docs.astral.sh/uv/getting-started/installation/). Confirm `uvx --version` works in a new terminal. Close Blender. List the potential destinations and confirm the intended version before installing.
 
@@ -68,7 +68,7 @@ npx -y tunasync-unity-mcp@2.6.10 doctor
 
 ## GIMP and GIMP MCP
 
-**Use for:** layered recolors, alpha masks, trim and seam repair. This recipe uses [GIMP MCP](https://github.com/gimp-mcp/gimp-mcp), which packages the plug-in and server together.
+**Use for:** layered recolors, alpha masks, trim, seam repair and [chibi character textures](../skills/vaw-chibi-character/SKILL.md). This recipe uses [GIMP MCP](https://github.com/gimp-mcp/gimp-mcp), which packages the plug-in and server together.
 
 1. Install [GIMP 3.2 or newer](https://www.gimp.org/downloads/) and [uv](https://docs.astral.sh/uv/getting-started/installation/). Launch GIMP once, then quit. Preview the plug-in destination.
 
