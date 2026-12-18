@@ -31,4 +31,6 @@ On a new or reimported Humanoid FBX, check **Rig → Configure → Mapping → H
 
 If the descriptor uses visemes, step through each mapped key including silence and rounded vowel shapes. Test speech while blinking, smiling and changing gestures. Confirm lip sync on a device **without** face tracking. If another system owns the jaw, test that path instead. Include mouth-interior pieces and their material assignments in side views.
 
+When closed-eye shapes (`blink`, wink, smile, chevron/scrunch) look smooth in Blender yet show an open-eye outline ring or horizontal shading crease in Unity, check the FBX Model Importer's **Blend Shape Normals** rule in [FBX replacement and recovery](../vaw-mesh/references/fbx-reimport.md) (set **Blend Shape Normals** to **Calculate** before checking **Legacy Blend Shape Normals** on Blender exports that omit blendshape normal deltas; checking Legacy hides the dropdown in the Inspector).
+
 Record which inputs were simulated. Only report hardware or network verification when observed with that hardware or a consenting observer.

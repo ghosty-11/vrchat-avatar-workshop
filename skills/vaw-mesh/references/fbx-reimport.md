@@ -49,6 +49,26 @@ A green check in Unity means it found the required bones. It does not prove that
 
 See [Unity's Humanoid configuration guide](https://docs.unity3d.com/2022.3/Documentation/Manual/ConfiguringtheAvatar.html) and [VRChat's lip sync modes](https://creators.vrchat.com/avatars/creating-your-first-avatar/).
 
+### Check Blend Shape Normals on Blender-exported FBX imports
+
+Blender's standard FBX exporter writes blendshape vertex position deltas without deformed normal deltas. If Unity's Model Importer leaves **Blend Shape Normals** on **Import**, Unity freezes the rest `Basis` normals onto every active blendshape—leaving visible open-eye socket shadow rings, middle eyelid creases, or stiff shading bands on closed eyes (`blink`, `>.<`, `happy`, `wink`) and draped garments under cel shaders even when the Blender mesh is completely smooth.
+
+1. Select the FBX in the Project window, open the **Model** tab, and verify **Import BlendShapes** is checked.
+2. Unless explicit deformed blendshape normal deltas were authored and verified in the FBX, set **Blend Shape Normals** to **Calculate** (`ModelImporterNormals.Calculate`) *before* checking **Legacy Blend Shape Normals** (enabling **Legacy Blend Shape Normals** hides the **Blend Shape Normals** dropdown in the Unity 2022.3 Inspector and computes blendshape normals from **Smoothing Angle**). Do **not** leave **Calculate** enabled without **Legacy**, as VRChat SDK3 flags non-legacy calculated blendshape normals as a build blocker.
+3. Apply the import settings and inspect closed-eye expressions (`blink`, chevron/scrunch, wink) and major cloth-drape keys directly in Unity under the target cel shader (not only in Blender). Verify zero ghost socket rings or seam lines appear when a key reaches `100`.
+4. To enforce this default automatically on newly authored assets via a scoped Unity `AssetPostprocessor` (`OnPreprocessModel`, gated on `importer.importSettingsMissing && importer.importBlendShapes` and excluding vendor/donor folders so established third-party `.meta` files stay untouched), set `importer.importBlendShapeNormals = ModelImporterNormals.Calculate;` and write Unity's `internal` `legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes` property through `SerializedObject` (or non-public reflection) rather than direct C# property assignment:
+
+```csharp
+importer.importBlendShapeNormals = ModelImporterNormals.Calculate;
+var serialized = new SerializedObject(importer);
+var legacy = serialized.FindProperty("legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes");
+if (legacy != null)
+{
+    legacy.boolValue = true;
+    serialized.ApplyModifiedPropertiesWithoutUndo();
+}
+```
+
 ### Check the prefab
 
 - Check the Console and the prefab's Overrides list before saving anything. Look for lost overrides, unexpected new children, missing references and a mesh that resolves to the wrong sub-asset. Check other consumers too.
