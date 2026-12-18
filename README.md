@@ -49,6 +49,7 @@ On a new or reimported Humanoid rig, check **Head → Jaw** even if Unity report
 | Build an original stylized chibi avatar from 2D art sheets | [Stylized chibi character creation](skills/vaw-chibi-character/SKILL.md) |
 | Build stylized anime or chibi hair with clean silhouettes and shading | [Anime and chibi hair in Blender](skills/vaw-anime-hair/SKILL.md) |
 | Audit or fix humanoid joint topology so bends deform cleanly when rigged | [Humanoid animation topology](skills/vaw-humanoid-topology/SKILL.md) |
+| Reduce triangles, texture VRAM, material slots or PhysBone cost without ruining shape keys | [Mesh & NDMF optimization](skills/vaw-mesh-optimize/SKILL.md) |
 | An outfit fits in Edit Mode but shifts when you press Play | [Outfits and accessories](skills/vaw-outfits/SKILL.md) |
 | A sleeve clips halfway through a slider | [Mesh, weights and shape keys](skills/vaw-mesh/SKILL.md) |
 | A recolor lost transparency or resets at runtime | [Textures and materials](skills/vaw-surfaces/SKILL.md) |
