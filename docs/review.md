@@ -27,7 +27,9 @@ The command reads the selection and writes a Console message. It does not modify
 
 ### Compatibility check
 
-Tested in an isolated Unity 2022.3.22f1 project with the Avatars SDK 3.10.6 for the baseline inspector checks (inactive renderers, external anchors, missing slots, missing axes, duplicate parameters, empty or oversized menus, repeated links and nested descriptors). The later additions (`AvatarWorkshopImportDefaults.cs` and the mixed-anchor, Blend Shape Normals, and Humanoid Jaw checks in `AvatarWorkshop.cs`) are verified against Unity 2022.3 / VRChat SDK 3.10.6 API references and `.fbx.meta` schemas, and should be smoke-tested in a disposable copy of your Unity project before relying on them.
+Tested in Unity 2022.3.22f1 with VRChat Avatars SDK 3.10.6:
+- **`AvatarWorkshop.cs`:** Compiled with `0` errors and executed **Tools → Avatar Workshop → Inspect Selected Root** with `0` exceptions across both the baseline checks (inactive renderers, external anchors, missing slots, missing axes, duplicate parameters, empty or oversized menus, repeated links, nested descriptors) and the expanded checks (mixed probe anchors, Blend Shape Normals, Humanoid Jaw).
+- **`AvatarWorkshopImportDefaults.cs`:** Compiled with `0` errors in Unity 2022.3.22f1 and left existing `.fbx.meta` files byte-identical on disk. End-to-end verification on brand-new (`importSettingsMissing == true`) FBX and PNG assets should be smoke-tested in a fresh or disposable copy of your project before relying on automatic defaults.
 
 ### Try a controlled failure
 
@@ -41,6 +43,8 @@ Copy [AvatarWorkshopImportDefaults.cs](../tools/Editor/AvatarWorkshopImportDefau
 - **Mipmapped textures:** sets `mipmapFilter = TextureImporterMipFilter.KaiserFilter`.
 
 Edit `IncludedRoots` at the top of the file if you want to restrict it to a single folder such as `"Assets/Avatars/"`. Remove the file through Unity's Project window to disable it.
+
+> **Unity Asset Pipeline v2 note:** Adding or removing any `AssetPostprocessor` that implements `OnPreprocessModel` or `OnPreprocessTexture` changes Unity's project-wide importer hash and triggers a full reimport of cached Library artifacts for all models and textures in the project. Existing `.meta` files are not modified, but in a large multi-avatar project the cache rebuild can take several minutes and resurface pre-existing warnings from third-party assets. Install `AvatarWorkshopImportDefaults.cs` in a new project or when you plan to keep it permanently rather than adding and removing it temporarily.
 
 ## Review without automation
 

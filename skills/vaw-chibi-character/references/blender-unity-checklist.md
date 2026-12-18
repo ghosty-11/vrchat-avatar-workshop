@@ -9,7 +9,7 @@ Detailed mesh, rigging, texturing, and Unity VRChat SDK3 setup targets paired wi
   - PhysBone chains: `Ear_L/R`, `Hair_Ahoge`, `Hair_Front_*`, `Hair_Side_*`, `Hair_Back_*`, `Tail_01..05`, `Skirt_*`, `CoatTail_*`, `BowTail_*`.
 - **Weights & Topology:** Normalized weights (`<= 4` influences/vertex, `0` unskinned vertices, `0` degenerate faces `< 1e-9 m²`). Unified continuous welded body skin (no disconnected cylinder capsules). Open returned hems (uncapped open ends; e.g., `cap_ends=False` / `cap_fill_type='NOTHING'`) on hollow skirts, sleeves, collars, and socks + modest fitted under-shorts.
 - **Shape Keys on `Body`:** All `15` VRChat visemes (`vrc.v_{sil,pp,ff,th,dd,kk,ch,ss,nn,rr,aa,e,ih,oh,ou}`) + `vrc.blink`, `vrc.blink_left`, `vrc.blink_right` (sweeping upper eyelid over rigid non-deforming irises!) + `happy`, `wink_left`, `surprised`, `pout`.
-- **FBX Export:** `apply_unit_scale=True`, `apply_scale_options='FBX_SCALE_ALL'`, `bake_space_transform=False`, `add_leaf_bones=False`, `mesh_smooth_type='FACE'`, `path_mode='COPY'`, `embed_textures=False`.
+- **FBX Export:** `apply_unit_scale=True`, `apply_scale_options='FBX_SCALE_ALL'`, `bake_space_transform=False`, `add_leaf_bones=False`, `mesh_smooth_type='SMOOTH_GROUP'` (Blender 5.x; `'FACE'` on Blender 4.x), `path_mode='COPY'`, `embed_textures=False`.
 
 ## Unity 2022.3 + `lilToon 2.4.1` + VRChat SDK3
 

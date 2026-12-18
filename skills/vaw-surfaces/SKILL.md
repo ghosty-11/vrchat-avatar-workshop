@@ -20,3 +20,7 @@ Start from the assigned renderer slot in the affected state, not the most likely
 If a material looks correct until the control activates, inspect the processed renderer's slot, material swaps and animated properties. Look for individual red, green, blue and alpha curves, including reset, intermediate and exit clips. A white animation key can override a dark material. Keep the fade's time, tangents and endpoints unless the request changes them. Change only a private owner and replay the whole cycle.
 
 For a seam, compare unlit color first, then lighting, normals and probe anchors. Include disabled renderers when checking generated copies. Anchor and bounds choices must fit the actual rig and largest motion. Verify culling near the camera edges. Preserve intentional differences between transparent layers, outlines and opaque materials.
+
+## Tactile detail without extra triangles
+
+When knitwear, fabric pleats, lace, or brushed fur needs richer surface read under cel shaders (`lilToon`) without adding geometry, author a subtle **tangent-space normal map** (`Texture Type: Normal Map`, linear/sRGB off, gentle bump scale) paired with delit albedo. Keep normal relief soft enough that cel-shadow boundaries stay smooth in portrait and 3/4 views rather than turning noisy or realistic.

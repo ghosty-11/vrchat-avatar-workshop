@@ -47,6 +47,7 @@ On a new or reimported Humanoid rig, check **Head → Jaw** even if Unity report
 | --- | --- |
 | Several avatars share the same scene or assets | [Identify the target and owners](skills/vaw-preflight/SKILL.md) |
 | Build an original stylized chibi avatar from 2D art sheets | [Stylized chibi character creation](skills/vaw-chibi-character/SKILL.md) |
+| Convert a high-poly sculpt, scan or AI-generated 3D mesh into a clean VRChat avatar | [Sculpt-to-avatar hybrid retopology](skills/vaw-sculpt-to-avatar/SKILL.md) |
 | Build stylized anime or chibi hair with clean silhouettes and shading | [Anime and chibi hair in Blender](skills/vaw-anime-hair/SKILL.md) |
 | Audit or fix humanoid joint topology so bends deform cleanly when rigged | [Humanoid animation topology](skills/vaw-humanoid-topology/SKILL.md) |
 | Reduce triangles, texture VRAM, material slots or PhysBone cost without ruining shape keys | [Mesh & NDMF optimization](skills/vaw-mesh-optimize/SKILL.md) |
@@ -55,6 +56,7 @@ On a new or reimported Humanoid rig, check **Head → Jaw** even if Unity report
 | A recolor lost transparency or resets at runtime | [Textures and materials](skills/vaw-surfaces/SKILL.md) |
 | A toggle sticks or the menu is hard to navigate | [Expressions and animations](skills/vaw-controls/SKILL.md) |
 | A hand gesture overrides face tracking | [Tracking and lip sync](skills/vaw-face/SKILL.md) |
+| Author eye sockets, closed eyelids, single tongue, chin falloff or SDK 3.10+ Native Face Tracking | [Native face tracking & facial anatomy](skills/vaw-native-face-tracking/SKILL.md) |
 | Cloth floats, hair catches or a touch target misses | [PhysBones and contacts](skills/vaw-dynamics/SKILL.md) |
 | Reduce cost without losing a feature | [Performance triage](skills/vaw-performance/SKILL.md) |
 | Check the result before you share it | [Verification](skills/vaw-verify/SKILL.md) |
@@ -64,7 +66,7 @@ On a new or reimported Humanoid rig, check **Head → Jaw** even if Unity report
 Copy either or both scripts from `tools/Editor/` into `Assets/Editor/` in a **copy** of an Avatars SDK project:
 
 - **[AvatarWorkshop.cs](tools/Editor/AvatarWorkshop.cs):** Read-only inspector. Select one scene root with a VRC Avatar Descriptor and choose **Tools → Avatar Workshop → Inspect Selected Root**. Flags missing scripts/meshes/materials, mixed or external probe anchors, accidental Humanoid **Jaw** mappings, Blender FBX **Blend Shape Normals** import traps, and expression-menu issues in the Unity Console.
-- **[AvatarWorkshopImportDefaults.cs](tools/Editor/AvatarWorkshopImportDefaults.cs):** Opt-in `AssetPostprocessor` that applies safe defaults to **newly imported** authored assets (`importSettingsMissing` only, skipping `Vendor`/`Donors`/`Third Party` folders so existing `.meta` files stay untouched): sets **Blend Shape Normals = Calculate** + **Legacy Blend Shape Normals** on new model imports where `Import BlendShapes` is enabled (Unity's default) and **Kaiser** mipmap filtering on new mipmapped textures.
+- **[AvatarWorkshopImportDefaults.cs](tools/Editor/AvatarWorkshopImportDefaults.cs):** Opt-in `AssetPostprocessor` that applies safe defaults to **newly imported** authored assets (`importSettingsMissing` only, skipping `Vendor`/`Donors`/`Third Party` folders so existing `.meta` files stay untouched): sets **Blend Shape Normals = Calculate** + **Legacy Blend Shape Normals** on new model imports where `Import BlendShapes` is enabled (Unity's default) and **Kaiser** mipmap filtering on new mipmapped textures. Best installed in a new project or kept permanently—adding or removing a model/texture `AssetPostprocessor` triggers a Unity Asset Pipeline v2 cached reimport across the project.
 
 No bridge is needed. See [what the tools check and what they cannot prove](docs/review.md).
 

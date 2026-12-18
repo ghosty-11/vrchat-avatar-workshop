@@ -59,7 +59,7 @@ Auto-calculated per-strand normals break cel-shading into noisy bands on every l
    m.mix_factor = 0.75  # ~0.65 bangs, ~0.85 crown/back
    ```
    Fade transfer vertex-group weights toward free lower tips so distant proxy projections never flatten sculpted lower waves.
-3. Apply `DomeNormals` on the export duplicate, assert `hair.data.has_custom_normals` is `True`, and exclude `dome_proxy` from FBX (`use_selection=True`, `mesh_smooth_type='FACE'`, `use_custom_props=False`, `add_leaf_bones=False`).
+3. Apply `DomeNormals` on the export duplicate, assert `hair.data.has_custom_normals` is `True`, and exclude `dome_proxy` from FBX (`use_selection=True`, `mesh_smooth_type='SMOOTH_GROUP'` on Blender 5.x or `'FACE'` on Blender 4.x, `use_custom_props=False`, `add_leaf_bones=False`).
 4. In Unity `ModelImporter`, set `importNormals = ModelImporterNormals.Import` (**never** `Calculate`).
 
 ## 5. `lilToon 2.4.1` Hair Shading & `VRCPhysBone` Layering

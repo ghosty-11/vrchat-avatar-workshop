@@ -1,5 +1,13 @@
 // Copy this file into Assets/Editor in a Unity project to apply safe import defaults
 // to newly imported authored assets without mutating established .meta files.
+//
+// NOTE (Unity Asset Pipeline v2): Adding or removing ANY AssetPostprocessor that
+// implements OnPreprocessModel or OnPreprocessTexture changes Unity's project-wide
+// importer dependency hash and triggers a full reimport of cached Library artifacts
+// for all models and textures in the project (existing .meta files stay untouched,
+// but reimporting a large multi-avatar project can take several minutes and resurface
+// pre-existing vendor import warnings). Install in a new/clean project or when you
+// intend to keep the postprocessor permanently rather than toggling it on and off.
 #if UNITY_EDITOR
 using System;
 using UnityEditor;

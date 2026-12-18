@@ -28,7 +28,7 @@ Never run blind global **Decimate** on a character head, hands, or deforming lim
    - Bidirectional BVH surface distance vs. the frozen beauty master: target **`<= 0.15 mm` median** and **`<= 0.60 mm` P95** across hero meshes.
    - Front silhouette IoU **`>= 99.5%`** at matched orthographic framing.
    - **`0`** non-manifold edges, winding errors, UV overlaps, or closed-eye/drape clipping regressions.
-   - Export FBX with explicit face smoothing groups (`mesh_smooth_type='FACE'`) so Unity's **Blend Shape Normals = Calculate + Legacy** succeeds with zero missing-smoothing-group warnings.
+   - Export FBX with explicit smoothing groups (`mesh_smooth_type='SMOOTH_GROUP'` on Blender 5.x; `'FACE'` fallback on Blender 4.x) so Unity's **Blend Shape Normals = Calculate + Legacy** succeeds with zero missing-smoothing-group warnings or normal drift.
 
 ## 2. Unity Non-Destructive Optimization Ladder (NDMF)
 
