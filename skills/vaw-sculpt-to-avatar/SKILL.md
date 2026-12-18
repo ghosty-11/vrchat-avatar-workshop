@@ -18,13 +18,13 @@ Choose [vaw-chibi-character](../vaw-chibi-character/SKILL.md) when sculpting fro
 
 ## Stage 1 — Part Separation & Shrinkwrapped Animation-Ready Retopology
 
-1. **Separate logically distinct surfaces** (`Head`, `Body`, `Hair`, `Outfit`, `Ears`/`Tail`, `Accessories`) so rigging, UV priority, shader settings, and toggle culling stay independent.
+1. **Separate logically distinct surfaces** (`Head+Body` welded as one continuous skin mesh with two material slots `Face` + `Body` when using Unity's `Legacy Blend Shape Normals`, plus separate `Hair`, `Outfit`, `Ears`/`Tail`, `Accessories`) so rigging, UV priority, shader settings, and toggle culling stay independent without introducing a neck shading band.
 2. **Open every hollow garment hem** (skirts, sleeves, collars, socks, cuffs) with an explicit open returned inner lip (`cap_ends=False`) and clean occluded skin/undergarments underneath so legs and arms animate freely without tearing sealed caps.
 3. **Author quad-dominant retopology (`>= 92%` quads) shrinkwrapped onto the donor sculpt.** Follow [vaw-humanoid-topology](../vaw-humanoid-topology/SKILL.md) for:
    - `>= 3` concentric hinge loops at elbows, knees, ankles, and finger knuckles,
    - continuous chest → deltoid → scapula wraps with U-shaped armpit gussets,
    - diagonal pelvic briefs loops for clean `90°` seated hip bends,
-   - `0.000 mm` coincident head/body neck seams with matched split normals (`<= 0.1°`).
+   - seamless welded head/body neck loop (`0.00°` normal continuity under Unity's `Legacy Blend Shape Normals`; only keep separate `0.000 mm` coincident head/body meshes with `<= 0.1°` matched split normals when imported custom normals stay preserved).
 4. **Freeze a high-craft beauty master** (immutable backup + SHA-256) before polygon reduction. Run **Structured Quad-Loop Reduction** ([vaw-mesh-optimize](../vaw-mesh-optimize/SKILL.md))—never blind global Decimate—to hit Desktop triangle budgets (`<= 70,000` tris for `Good`/`Medium`) while verifying bidirectional BVH surface deviation (`<= 0.15 mm` median, `<= 0.60 mm` P95) and front silhouette IoU (`>= 99.5%`).
 
 ## Stage 2 — Clean Semantic UVs, Delit Albedo Baking & Zero-Tri Surface Detail

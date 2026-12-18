@@ -25,8 +25,9 @@ Use [references/facial-anatomy-and-native-ft.md](references/facial-anatomy-and-n
 
 1. **Audit interior mouth components before adding a tongue:**
    - Inspect connected mesh islands inside the mouth and delete any inherited static floor tongue pad so the avatar never renders a double tongue when extending or curling.
-2. **Keep the oral vault watertight and collision-free:**
+2. **Keep the oral vault watertight, low-resting, and collision-free:**
    - Maintain a single open boundary along the lip rim with no holes behind the teeth or palate.
+   - Rest the articulated tongue blade naturally on the **lower oral floor** (dropping with the jaw during `JawOpen` and `aa`), and curve `TongueOut` and blep poses gently downward so the extended tip rests naturally over the **lower lip** instead of jutting straight out from mid-mouth.
    - Sweep full tongue extension, curl, and directional poses and confirm `0` blade-to-vault or blade-to-lip intersections.
 3. **Sculpt broad `C1` chin falloffs and verify under two lighting regimes:**
    - Author `MouthFrown` and `LipPucker` (`Upper` and `Lower`, `L` and `R`) with a broad, smooth `C1` radial falloff across the perioral and sublabial chin so cel shaders (`lilToon`) avoid harsh shadow blotches under `Frown`, `Pucker/Kiss`, and `Pout` mixes.
@@ -48,8 +49,9 @@ Use [references/facial-anatomy-and-native-ft.md](references/facial-anatomy-and-n
 1. **Run a BVH intersection sweep in Blender and Unity:**
    - Bake deformed meshes (`SkinnedMeshRenderer.BakeMesh` in Unity) and test bounding volume hierarchy (BVH) intersections across single keys, tongue extension ramps, and common mixes (`Frown + Press`, `Pucker + JawOpen`, `Smile + TongueOut`).
    - Report any remaining extreme-mix lip overlaps explicitly rather than claiming universal zero overlap.
-2. **Verify Unity studio renders against shadow-off controls:**
+2. **Verify Unity renders across angled lighting and shadow-off controls:**
    - Confirm `0 px` horizontal eyelid shadow streaks on `blink` and `>.<` compared against shadow-off controls, and `0 px` unwanted studio cel-shader chin blotches on `Frown`, `Pucker/Kiss`, and `Pout` mixes.
+   - Inspect rest face shading under an **angled overhead directional light** (as well as side, rim, and dusk angles) to catch mouth-halo `(0, 1, 0)` fallback normals or horizontal neck seams that straight-on studio lights hide.
 3. **Simulate FX states and tracking-loss fallback:**
    - Drive the FX controller through Unity `PlayableGraph` to verify neutral rest, manual gestures, tracking-active suppression, visemes, and tracking-loss recovery.
    - State explicitly that Editor and `PlayableGraph` checks do not replace live verification on a face-tracking headset.
