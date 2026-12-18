@@ -16,7 +16,9 @@ The command reads the selection and writes a Console message. It does not modify
 | Observation | What to check next |
 | --- | --- |
 | Missing scripts or mesh/material slots | Locate the relative path, including inactive objects. Check dependency versions and whether the empty slot is intentional before removing anything. |
-| External probe anchor | Compare with the intended rig and generated result. A builder may remap it. An unset anchor is not flagged. |
+| External or mixed probe anchors | Compare with the intended rig and generated result. A builder may remap anchors. Mixed set/unset anchors across renderers are flagged because mismatched anchors can cause lighting seams (for example, between separate head and body meshes). |
+| Blend Shape Normals (`Import` or non-legacy `Calculate`) | On Blender-exported FBX files with shape keys, `Import` freezes rest normals onto closed eyes and deformed cloth, while `Calculate` without `Legacy Blend Shape Normals` triggers a VRChat SDK3 blocker. Set `Calculate` before enabling `Legacy` (or use [AvatarWorkshopImportDefaults.cs](../tools/Editor/AvatarWorkshopImportDefaults.cs) for newly imported authored FBX files). |
+| Humanoid Jaw mapped while LipSync is not `JawFlapBone` | Inspect **Rig → Configure → Mapping → Head → Jaw** and clear accidental hair/accessory assignments. |
 | Duplicate or undeclared parameter | Inspect the assigned custom parameter asset and generated names. Missing assets may be supplied by a builder. |
 | Too many controls, empty page or missing submenu | Check the generated page after any pagination. Repeated links are counted, not treated as errors. |
 | Missing puppet axis | Confirm the axis assignments, not just the optional main parameter. |
@@ -25,11 +27,20 @@ The command reads the selection and writes a Console message. It does not modify
 
 ### Compatibility check
 
-Tested in an isolated Unity 2022.3.22f1 project with the Avatars SDK 3.10.6. A synthetic hierarchy exercised inactive renderers, external anchors, missing slots, missing axes, duplicate parameters, empty or oversized menus, repeated links and nested descriptors. This checks the inspector, not a particular avatar or bridge installation.
+Tested in an isolated Unity 2022.3.22f1 project with the Avatars SDK 3.10.6 for the baseline inspector checks (inactive renderers, external anchors, missing slots, missing axes, duplicate parameters, empty or oversized menus, repeated links and nested descriptors). The later additions (`AvatarWorkshopImportDefaults.cs` and the mixed-anchor, Blend Shape Normals, and Humanoid Jaw checks in `AvatarWorkshop.cs`) are verified against Unity 2022.3 / VRChat SDK 3.10.6 API references and `.fbx.meta` schemas, and should be smoke-tested in a disposable copy of your Unity project before relying on them.
 
 ### Try a controlled failure
 
 On a disposable copy with no existing script errors, run the report once. Add an inactive child called `Probe` with a Skinned Mesh Renderer and no mesh. Run it again. Look for `Missing mesh: Probe`, including when the child is inactive. Remove the trial child and confirm the finding disappears. If an unrelated avatar appears in the report, stop and inspect your selection.
+
+### Optional import defaults (`AvatarWorkshopImportDefaults.cs`)
+
+Copy [AvatarWorkshopImportDefaults.cs](../tools/Editor/AvatarWorkshopImportDefaults.cs) into `Assets/Editor/` if you want Unity to apply two workshop defaults automatically on **new** authored imports (`AssetImporter.importSettingsMissing == true`, never rewriting existing `.meta` files and skipping `Donors`, `Vendor`, `Vendors`, `Third Party`, `ThirdParty`, and `Packages` path segments):
+
+- **Models with `Import BlendShapes` enabled (Unity's default):** sets `importBlendShapeNormals = ModelImporterNormals.Calculate` and enables `Legacy Blend Shape Normals` via `SerializedObject` (`legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes = true`).
+- **Mipmapped textures:** sets `mipmapFilter = TextureImporterMipFilter.KaiserFilter`.
+
+Edit `IncludedRoots` at the top of the file if you want to restrict it to a single folder such as `"Assets/Avatars/"`. Remove the file through Unity's Project window to disable it.
 
 ## Review without automation
 

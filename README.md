@@ -58,9 +58,14 @@ On a new or reimported Humanoid rig, check **Head → Jaw** even if Unity report
 | Reduce cost without losing a feature | [Performance triage](skills/vaw-performance/SKILL.md) |
 | Check the result before you share it | [Verification](skills/vaw-verify/SKILL.md) |
 
-## Optional Unity inspection tool
+## Optional Unity editor tools
 
-Copy [AvatarWorkshop.cs](tools/Editor/AvatarWorkshop.cs) into `Assets/Editor/` in a **copy** of an Avatars SDK project. Select one scene root with a VRC Avatar Descriptor. Choose **Tools → Avatar Workshop → Inspect Selected Root**. The report goes to the Unity Console. It includes inactive children and flags missing references and expression-menu issues. No bridge is needed. See [what it checks and what it cannot prove](docs/review.md).
+Copy either or both scripts from `tools/Editor/` into `Assets/Editor/` in a **copy** of an Avatars SDK project:
+
+- **[AvatarWorkshop.cs](tools/Editor/AvatarWorkshop.cs):** Read-only inspector. Select one scene root with a VRC Avatar Descriptor and choose **Tools → Avatar Workshop → Inspect Selected Root**. Flags missing scripts/meshes/materials, mixed or external probe anchors, accidental Humanoid **Jaw** mappings, Blender FBX **Blend Shape Normals** import traps, and expression-menu issues in the Unity Console.
+- **[AvatarWorkshopImportDefaults.cs](tools/Editor/AvatarWorkshopImportDefaults.cs):** Opt-in `AssetPostprocessor` that applies safe defaults to **newly imported** authored assets (`importSettingsMissing` only, skipping `Vendor`/`Donors`/`Third Party` folders so existing `.meta` files stay untouched): sets **Blend Shape Normals = Calculate** + **Legacy Blend Shape Normals** on new model imports where `Import BlendShapes` is enabled (Unity's default) and **Kaiser** mipmap filtering on new mipmapped textures.
+
+No bridge is needed. See [what the tools check and what they cannot prove](docs/review.md).
 
 ## What stays yours
 

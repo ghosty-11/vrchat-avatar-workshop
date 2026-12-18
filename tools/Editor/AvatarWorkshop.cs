@@ -42,6 +42,9 @@ namespace AvatarWorkshop
                 ? "(root)" : AnimationUtility.CalculateTransformPath(node, root.transform);
 
             int renderers = 0, hidden = 0, slots = 0;
+            var checkedModels = new HashSet<string>(StringComparer.Ordinal);
+            var anchorSet = new HashSet<Transform>();
+            bool hasUnsetAnchor = false;
             foreach (var node in root.GetComponentsInChildren<Transform>(true))
             {
                 int missing = GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(node.gameObject);
@@ -54,16 +57,26 @@ namespace AvatarWorkshop
                     var mesh = renderer is SkinnedMeshRenderer skin
                         ? skin.sharedMesh : node.GetComponent<MeshFilter>()?.sharedMesh;
                     if (!mesh) Note($"Missing mesh: {Relative(node)}");
+                    else if (renderer is SkinnedMeshRenderer && mesh.blendShapeCount > 0)
+                        InspectBlendShapeNormals(mesh, checkedModels, Note);
                     var materials = renderer.sharedMaterials;
                     slots += materials.Length;
                     if (materials.Length == 0) Note($"No material slots: {Relative(node)}");
                     for (int i = 0; i < materials.Length; i++)
                         if (!materials[i]) Note($"Missing material [{i}]: {Relative(node)}");
                     var anchor = renderer.probeAnchor;
-                    if (anchor && !anchor.IsChildOf(root.transform))
-                        Note($"External probe anchor: {Relative(node)}");
+                    if (anchor)
+                    {
+                        anchorSet.Add(anchor);
+                        if (!anchor.IsChildOf(root.transform))
+                            Note($"External probe anchor: {Relative(node)}");
+                    }
+                    else hasUnsetAnchor = true;
                 }
             }
+            if (anchorSet.Count > 1 || (anchorSet.Count == 1 && hasUnsetAnchor))
+                Note($"Mixed probe anchors across renderers ({anchorSet.Count} set, unset present={hasUnsetAnchor})");
+            InspectHumanoidJaw(root, avatar, Note);
             report.AppendLine($"Mesh renderers: {renderers} | Hidden or disabled: {hidden} | Slots: {slots}");
             if (!avatar.customExpressions)
                 report.AppendLine("Default expressions. No custom menu checked.");
@@ -71,6 +84,43 @@ namespace AvatarWorkshop
                 InspectExpressions(avatar, report, Note);
 
             return report.Append($"Findings: {findings} (review in context; not SDK validation)").ToString();
+        }
+
+        static void InspectBlendShapeNormals(Mesh mesh, HashSet<string> checkedModels, Action<string> note)
+        {
+            string assetPath = AssetDatabase.GetAssetPath(mesh);
+            if (string.IsNullOrEmpty(assetPath) || !checkedModels.Add(assetPath)) return;
+            var importer = AssetImporter.GetAtPath(assetPath) as ModelImporter;
+            if (!importer || !importer.importBlendShapes) return;
+
+            bool legacy;
+            using (var serialized = new SerializedObject(importer))
+            {
+                var legacyProp = serialized.FindProperty("legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes");
+                if (legacyProp == null) return;
+                legacy = legacyProp.boolValue;
+            }
+
+            if (importer.importBlendShapeNormals == ModelImporterNormals.Import && !legacy)
+            {
+                note($"Blend Shape Normals = Import on '{assetPath}' (verify deformed closed-eye/cloth normals in Unity; Blender FBX omits normal deltas)");
+            }
+            else if (importer.importBlendShapeNormals == ModelImporterNormals.Calculate && !legacy)
+            {
+                note($"Blend Shape Normals = Calculate without Legacy on '{assetPath}' (VRChat SDK3 flags non-legacy Calculate as a build blocker)");
+            }
+        }
+
+        static void InspectHumanoidJaw(GameObject root, VRCAvatarDescriptor avatar, Action<string> note)
+        {
+            if (!root.TryGetComponent<Animator>(out var animator) || !animator.isHuman) return;
+            var jaw = animator.GetBoneTransform(HumanBodyBones.Jaw);
+            if (!jaw) return;
+            if (avatar.lipSync != VRC.SDKBase.VRC_AvatarDescriptor.LipSyncStyle.JawFlapBone)
+            {
+                string path = AnimationUtility.CalculateTransformPath(jaw, root.transform);
+                note($"Humanoid Jaw mapped to '{path}' while LipSync is {avatar.lipSync} (verify not accidental hair/accessory mapping)");
+            }
         }
 
         static void InspectExpressions(VRCAvatarDescriptor avatar, StringBuilder report, Action<string> note)
