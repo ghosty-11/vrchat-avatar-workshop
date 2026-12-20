@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "tunasync": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "tunasync-unity-mcp@2.6.10"
+      ]
+    },
+    "blender": {
+      "command": "uvx",
+      "args": [
+        "mcp-for-blender@2.5.2"
+      ],
+      "env": {
+        "DISABLE_TELEMETRY": "true",
+        "BLENDER_MCP_SAFE_MODE": "1"
+      }
+    },
+    "gimp": {
+      "command": "uvx",
+      "args": [
+        "gimp-mcp-plugin@0.11.0"
+      ]
+    }
+  }
+}
