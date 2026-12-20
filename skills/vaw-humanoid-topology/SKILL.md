@@ -9,6 +9,8 @@ Use this skill before weight painting or rigging a humanoid avatar in Blender (s
 
 Pair with [vaw-mesh](../vaw-mesh/SKILL.md) for Blender/Unity round-trip and FBX safety, and [vaw-performance](../vaw-performance/SKILL.md) when balancing deformation loops against triangle budgets (such as Desktop Medium `<= 70,000` triangles). Detailed per-joint loop diagrams, pole rules, segment minimums, and stress-test angles live in [references/joint-topology-patterns.md](references/joint-topology-patterns.md).
 
+Before placing loops, [map the required movements and practice patch transitions](references/patch-planning.md). Use the joint counts as starting points for the target design. If a bend fails, check the pivot, weight distribution and imported skinning limits before adding geometry.
+
 ## 1. Core Principles (Deformation Before Grid Aesthetics)
 
 [Start with the fewest useful quads](../vaw-mesh/SKILL.md#start-with-the-fewest-useful-quads). Reserve the required bend rings first. Keep broad spans between joints sparse unless the stress test shows a loss of volume, clearance or silhouette.

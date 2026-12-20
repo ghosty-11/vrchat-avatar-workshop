@@ -23,4 +23,6 @@ For a seam, compare unlit color first, then lighting, normals and probe anchors.
 
 ## Tactile detail without extra triangles
 
+If a bevel looks wavy, an X appears across a quad or a hard edge shows a seam, [isolate geometry, normals and baking](../vaw-mesh/references/shading-and-bakes.md) before increasing texture size.
+
 When knitwear, fabric pleats, lace, or brushed fur needs richer surface read under cel shaders (`lilToon`) without adding geometry, author a subtle **tangent-space normal map** (`Texture Type: Normal Map`, linear/sRGB off, gentle bump scale) paired with delit albedo. Keep normal relief soft enough that cel-shadow boundaries stay smooth in portrait and 3/4 views rather than turning noisy or realistic.

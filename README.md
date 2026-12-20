@@ -8,7 +8,7 @@ A field guide and agent skill pack for creating, customizing and optimizing VRCh
 
 Created by [@ghosty-11](https://github.com/ghosty-11).
 
-[First toggle tutorial](docs/first-toggle.md) · [Connect your tools](docs/setup.md) · [Troubleshooting](docs/field-notes.md) · [Agent instructions](WORKSHOP.md)
+[First toggle tutorial](docs/first-toggle.md) · [Blender mesh lab](examples/mesh-lab.md) · [Connect your tools](docs/setup.md) · [Troubleshooting](docs/field-notes.md) · [Agent instructions](WORKSHOP.md)
 
 ## Start in five minutes
 
@@ -33,6 +33,12 @@ The [configuration example](examples/mcp.json) includes pinned launch commands, 
 
 **Optional: [Codex for texture generation](docs/setup.md#codex-for-texture-generation).** Use built-in image generation to draft fabric patterns, decals or surface tiles. Try the same woven swatch on an avatar jacket and a world’s sofa. Finish seams and masks in GIMP, then check the fit in Blender and Unity. No extra MCP server is needed.
 
+## Practice before you rig
+
+Try the [mesh lab](examples/mesh-lab.md) with three scratch shapes. Compare two hair locks with the same triangle count, decide whether to add sides or reshape a bottle lip, and find a blink that clips despite passing at both endpoints. No avatar or plug-in required.
+
+For character work, [map the motion before placing loops](skills/vaw-humanoid-topology/references/patch-planning.md). For accessory details, [compare geometry, normals and baking](skills/vaw-mesh/references/shading-and-bakes.md) under the same light.
+
 ## Before replacing an FBX
 
 **Keep the Unity prefab and its overrides.** Export from Blender to a staging folder first. Rehearse the replacement at the same path in a disposable copy of the project. Replace only the FBX, never its `.meta` file. Keeping the asset ID is necessary, but Unity also needs the correct meshes, bones and animation paths inside the model.
@@ -46,10 +52,13 @@ On a new or reimported Humanoid rig, check **Head → Jaw** even if Unity report
 | Symptom or goal | Start here |
 | --- | --- |
 | Several avatars share the same scene or assets | [Identify the target and owners](skills/vaw-preflight/SKILL.md) |
-| Model clothing, shoes or a prop without unnecessary geometry | [Start with the fewest useful quads](skills/vaw-mesh/SKILL.md#start-with-the-fewest-useful-quads) |
+| Choose how much geometry a mesh needs | [Start with the fewest useful quads](skills/vaw-mesh/SKILL.md#start-with-the-fewest-useful-quads) |
+| Create clothing, shape folds or transfer weights across layers | [Garment construction](skills/vaw-garments/SKILL.md) |
+| Make a bottle, hairpin, buckle or hanging charm | [Prop and accessory modeling](skills/vaw-props/SKILL.md) |
 | Build an original stylized chibi avatar from 2D art sheets | [Stylized chibi character creation](skills/vaw-chibi-character/SKILL.md) |
 | Convert a high-poly sculpt, scan or AI-generated 3D mesh into a clean VRChat avatar | [Sculpt-to-avatar hybrid retopology](skills/vaw-sculpt-to-avatar/SKILL.md) |
 | Build stylized anime or chibi hair with clean silhouettes and shading | [Anime and chibi hair in Blender](skills/vaw-anime-hair/SKILL.md) |
+| Shape bangs, fix a flipped curl or control a sliding highlight | [Hair construction and shading exercises](skills/vaw-anime-hair/references/hair-construction.md) |
 | Audit or fix humanoid joint topology so bends deform cleanly when rigged | [Humanoid animation topology](skills/vaw-humanoid-topology/SKILL.md) |
 | Reduce triangles, texture VRAM, material slots or PhysBone cost without ruining shape keys | [Mesh & NDMF optimization](skills/vaw-mesh-optimize/SKILL.md) |
 | An outfit fits in Edit Mode but shifts when you press Play | [Outfits and accessories](skills/vaw-outfits/SKILL.md) |

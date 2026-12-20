@@ -13,6 +13,8 @@ For new facial geometry, [start with the fewest useful quads](../vaw-mesh/SKILL.
 
 ## 1. Eye sockets, Eye Look, and flush closed eyelids (Blender)
 
+Map the [travel of the lids and mouth corners](../vaw-humanoid-topology/references/patch-planning.md#eyelids-and-mouth-corners) before building the full expression set. If a blink clips only halfway, compare the straight blend path with the curved eye. Test the actual Unity driver, not a Blender-only correction.
+
 1. **Keep eye sockets shallow and concentric:**
    - Sculpt a concentric spherical eye socket with a `1.5–2.2 mm` lid floor recess rather than a sunken `5+ mm` cavity that darkens in three-quarter views.
    - Smooth orbital perimeter normals so toon lighting wraps cleanly from the brow ridge onto the upper lid.

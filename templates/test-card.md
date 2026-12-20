@@ -11,6 +11,9 @@ Use one card per target and revision. Record **pass**, **fail**, **not run** or 
 | Authored source and other consumers | | | |
 | New mesh or retopology: source quads, evaluated triangles, Unity vertices and triangles | | | |
 | Matched wireframe and shaded views, tightest fit and bend, reason to keep or remove loops | | | |
+| Hair: nape, silhouette and highlight during head motion and a separate camera orbit | | | |
+| Garment: supported and hanging areas, donor weights and layer combinations | | | |
+| Accessory: grip or mount, motion and release, processed pivot and reset | | | |
 | FBX replacement rehearsed at the same path in a project copy; original `.meta`, asset ID and referenced sub-assets checked | | | |
 | Existing prefab overrides, renderer assignments, bone paths, material order and animated blendshapes survive reimport | | | |
 | Humanoid Jaw is not a hair bone; Jaw Flap Bone uses the real jaw if selected; speech and silence tested | | | |

@@ -7,6 +7,8 @@ description: "Use for fitting a compatible VRChat outfit or attaching a rigid pr
 
 Start from a confirmed descriptor and a restorable duplicate. Keep the vendor source unchanged. Read the item's own setup instructions and inspect its existing components before adding any.
 
+If the item does not exist yet, start with [garment construction](../vaw-garments/SKILL.md) or [modeling props and their mounts](../vaw-props/SKILL.md). Return here to attach the finished item.
+
 ## Choose one attachment method
 
 | Item | First action | Stop condition |

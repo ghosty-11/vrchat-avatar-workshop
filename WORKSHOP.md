@@ -16,7 +16,9 @@ For every new mesh or authorized rebuild, check density before final rigging and
 
 | Question | Guide |
 | --- | --- |
-| How do I model a garment, shoe or accessory without excess geometry? | [Start with the fewest useful quads](skills/vaw-mesh/SKILL.md#start-with-the-fewest-useful-quads) |
+| How do I choose mesh density before rigging? | [Start with the fewest useful quads](skills/vaw-mesh/SKILL.md#start-with-the-fewest-useful-quads) |
+| How do I build a skirt, sleeve or fitted shoe and transfer weights? | [Garments](skills/vaw-garments/SKILL.md) |
+| How do I model a hand prop, pin, buckle or charm around its attachment? | [Props and accessories](skills/vaw-props/SKILL.md) |
 | How do I sculpt, rig, texture and import a stylized chibi avatar from scratch? | [Chibi character](skills/vaw-chibi-character/SKILL.md) |
 | How do I convert a raw sculpt, scan or AI-generated 3D mesh into a clean VRChat avatar? | [Sculpt to avatar](skills/vaw-sculpt-to-avatar/SKILL.md) |
 | How do I shape crescent anime hair locks, custom normals and hair shading? | [Anime hair](skills/vaw-anime-hair/SKILL.md) |

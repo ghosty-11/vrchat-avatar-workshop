@@ -18,6 +18,8 @@ Pair with [vaw-anime-hair](../vaw-anime-hair/SKILL.md) for cohesive hair silhoue
 
 ## 2. Stylized Chibi Craft Standards (Blender 5.x)
 
+Try rough [expression and pose studies](../vaw-humanoid-topology/references/patch-planning.md) before locking the body. For the costume, separate [cloth supports and folds](../vaw-garments/SKILL.md) from [rigid accessories and grip points](../vaw-props/SKILL.md). Use the reference design to choose proportions and footwear.
+
 For each part, [start with the fewest useful quads](../vaw-mesh/SKILL.md#start-with-the-fewest-useful-quads). Use the turntable to decide where the outline needs support. Test bends before committing to the final rig.
 
 - **Head, Ears & Face (Primary Focal Point):** Soft mochi-oval chibi head (`W/H ≈ 1.12–1.18`), eyes in the lower half, compact rounded back cranium, subtle tiny nose bump, smooth ellipsoid-transferred face normals (`lilToon` cel shadow sweeps cleanly with zero lumps), shallow concentric spherical eye sockets (`~1.5–2.2 mm` lid floor recess rather than sunken cavities) with flush upper-eyelid flaps over **rigid non-deforming irises** (zero mid-blink iris squashing or lash-through-skin clipping), stylized tapered anime human ears (`~12°` tilt, soft ellipsoid-blended normal shading so they read as warm 2D anime ears rather than flat stickers or harsh realistic holes), `2048²` painted irises (supporting heterochromatic styles and multi-sparkle highlights), rosy blush, and `:3` resting mouth with a clean single-shell oral cavity.

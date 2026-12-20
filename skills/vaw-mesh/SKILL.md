@@ -1,6 +1,6 @@
 ---
 name: vaw-mesh
-description: "Use to create or retopologize VRChat meshes in Blender, including clothing, shoes, props and accessories, or to fix weights, clipping, shape keys, UVs, normals and FBX reimport without breaking Unity prefab bindings. Not for Unity-only material or menu work."
+description: "Use to create or retopologize VRChat meshes in Blender, budget accessory geometry or fix weights, clipping, shape keys, UVs, normals and FBX reimport. Not for Unity-only material or menu work."
 ---
 
 # Build and edit meshes for Blender and Unity
@@ -8,6 +8,8 @@ description: "Use to create or retopologize VRChat meshes in Blender, including 
 Create original parts in a separate working file. For existing meshes, work only on a licensed duplicate and [establish a control](#establish-a-control-for-existing-meshes) before editing. Prefer the actual authoring file and its export recipe. If the effective Unity mesh is the product of a merge, find the contributing sources first. Do not overwrite an FBX with a processed mesh.
 
 **Before exporting over an existing Unity asset**, follow the [FBX replacement and recovery checklist](references/fbx-reimport.md). Confirm the renderer actually uses that asset. Preserve the existing prefab, the FBX path and its `.meta` file. A successful import at a different path does not prove that the original references survive. Stop on unplanned hierarchy changes or missing overrides.
+
+For construction from a reference, use [garments](../vaw-garments/SKILL.md) for fabric and layered fit or [props](../vaw-props/SKILL.md) for grips and mounts. If a highlight breaks or a bake shows diagonal seams, follow the [shading and bake tests](references/shading-and-bakes.md) before adding faces.
 
 ## Start with the fewest useful quads
 

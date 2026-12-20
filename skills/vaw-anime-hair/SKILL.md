@@ -9,9 +9,9 @@ Use this procedure when building or overhauling stylized anime/chibi hair so it 
 
 Pair with [vaw-chibi-character](../vaw-chibi-character/SKILL.md) when building full stylized avatars from scratch, and [vaw-mesh](../vaw-mesh/SKILL.md), [vaw-surfaces](../vaw-surfaces/SKILL.md), [vaw-dynamics](../vaw-dynamics/SKILL.md), and [vaw-verify](../vaw-verify/SKILL.md) for FBX export, shader tuning, PhysBone testing, and final validation.
 
-## 1. Chibi Head & Hair Silhouette Guardrails (Measure First!)
+## 1. Plan the silhouette
 
-Bad hair almost always starts from a misproportioned skull or vertical crown bloat. Verify the bare head orthographically (`85 mm` camera) against references before adding strands:
+For mesh bangs, curve sweeps, nape fit or a broken highlight, follow [hair construction and troubleshooting](references/hair-construction.md). Match the bare head and haircut in orthographic views. Treat the following chibi proportions, lock counts and clearances as starting examples, not requirements for other designs:
 
 - **Front mochi-oval ratio:** `W / H = 1.12–1.18` (`H` = chin to bare crown); eye centers sit **55–62% down from crown** (lower half) with soft full lower cheeks and a gentle chin.
 - **Side profile cranium:** Forehead-to-occiput depth **`0.88–0.96 W`**. Round the occiput smoothly into the nape — never extrude the back skull backward or dome the upper crown too high.
@@ -26,11 +26,11 @@ Bad hair almost always starts from a misproportioned skull or vertical crown blo
 3. **Layer 2 — Overlapping Bangs & Inward Cheek Locks:** Establish a clear center parting or master M-lock over the nose bridge, layered foreground-over-background so front locks cast soft depth onto under-locks. Curve cheek-framing locks **inward toward the cheeks** (never stiff vertical pipes; keep `90°` profile eyes unblocked).
 4. **Layer 3 — Accent Wisps, Twin Buns & Ahoge:** Add thin stray locks (`~1/3` primary width) with lively S-curves breaking the contour, wrap loose wisps around compact twin buns (avoid oversized snail shells), and cap with a curved ahoge.
 
-## 3. Crescent Lock Geometry (Never Round Tubes!)
+## 3. Choose the lock profile
 
 [Start with the fewest useful quads](../vaw-mesh/SKILL.md#start-with-the-fewest-useful-quads). Space rings farther apart on straight runs. Add them at changes in curvature, taper or bend, then check the silhouette and sway before repeating a lock across the head.
 
-Sweep an **8-vertex crescent/wedge cross-section** in a parallel-transport frame (`X` across width `W`, `Y` outward):
+For a broad lock, try this eight-point crescent in a parallel-transport frame (`X` across width `W`, `Y` outward). Use a mesh strip instead when the fringe needs a precise cutout:
 
 ```python
 # Normalized (x, y) / W: 149-deg outer ridge, concave underside, beveled edges (5.56:1 W:D)
@@ -40,14 +40,14 @@ PROFILE = [
 ]
 ```
 
-- **Aspect ratio:** Enforce width:depth **`>= 4:1`** (`5.56:1` default). Reject thicker tubular profiles.
+- **Aspect ratio:** This example is `5.56:1`. Match the reference in cross-section before adding sides.
 - **Smooth taper:** Scale `X` and `Y` together along normalized arc length `t` via `(0.0, 0.85), (0.20, 1.00), (0.65, 0.72), (0.90, 0.26), (1.00, 0.00)`.
-- **Clean apex & buried roots:** At `t = 1.0`, emit **one apex vertex** connected to the previous ring by 8 triangles — never a zero-radius ring. Bury open roots **`0.03–0.06 W`** tangentially inside the Layer 0 cap; never expose flat end caps.
+- **Pointed tips:** End the final nonzero ring at one apex vertex, not a collapsed ring. Bury roots tangentially in the cap. Inspect for gaps in motion.
 - **Straightened vertical strip UVs:** Seam along the concave underside center edge; straighten islands (`U` perimeter `0..1`, `V` arc length `0..1` root→tip) so one 2048² atlas drives smooth gradients, fiber strokes, and consistent highlight height.
 
 ## 4. Blender 5.3.1 → Unity Custom Normal Transfer
 
-Auto-calculated per-strand normals break cel-shading into noisy bands on every lock seam. Transfer smooth dome normals:
+If the crown shades as separate stripes, compare plain smoothing with this transfer on a duplicate:
 
 1. Create a smooth, outward-facing **hair-envelope ellipsoid proxy** matching the finished outer hair volume (not the naked skull). Apply scale and smooth-shade both meshes. Do **not** use removed `Mesh.use_auto_smooth`.
 2. Add a `DATA_TRANSFER` modifier (after topology modifiers, **before** `ARMATURE`; avoid modifier baking on shape-key meshes):
@@ -62,7 +62,7 @@ Auto-calculated per-strand normals break cel-shading into noisy bands on every l
    ```
    Fade transfer vertex-group weights toward free lower tips so distant proxy projections never flatten sculpted lower waves.
 3. Apply `DomeNormals` on the export duplicate, assert `hair.data.has_custom_normals` is `True`, and exclude `dome_proxy` from FBX (`use_selection=True`, `mesh_smooth_type='SMOOTH_GROUP'` on Blender 5.x or `'FACE'` on Blender 4.x, `use_custom_props=False`, `add_leaf_bones=False`).
-4. In Unity `ModelImporter`, set `importNormals = ModelImporterNormals.Import` (**never** `Calculate`).
+4. To retain custom base normals, use `ModelImporterNormals.Import`. Check blendshape normals separately.
 
 ## 5. `lilToon 2.4.1` Hair Shading & `VRCPhysBone` Layering
 
@@ -73,6 +73,6 @@ Auto-calculated per-strand normals break cel-shading into noisy bands on every l
 
 ## 6. Verification Checklist
 
-1. Side-by-side overlay of `0°`, `45°`, `90°`, `180°` renders (plus black silhouette check) against references confirms mochi head proportions and cohesive swept hair.
-2. Zero exposed root caps, zero degenerate tips (`< 1e-9 m²`), `hair.data.has_custom_normals == True`, Unity `ModelImporterNormals.Import`.
-3. Rest clearance `>= 15 mm` from sleeves, back, bow, and tail; continuous Angel Ring; zero interior spaghetti outlines.
+1. Compare solid silhouettes and lit renders at `0°`, `45°`, `90°` and `180°` with the design.
+2. Check for exposed roots and degenerate tips. If you used custom normals, confirm they survive import.
+3. Inspect the nape, shoulders and accessories in motion. Check the highlight and outlines during a camera orbit.

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 274" role="img" aria-labelledby="title desc">
+  <title id="title">Three ways to test a mesh</title>
+  <desc id="desc">A swept lock with transverse rings, a bottle profile and its rotation axis, and the difference between an eye surface and the straight path of a closing lid.</desc>
+  <style>
+    text{font:600 16px system-ui,sans-serif;fill:#263654;text-anchor:middle}
+    .label{font:600 13px monospace;letter-spacing:1.6px;fill:#087c73}
+    .panel,.line,.accent,.guide{stroke-linecap:round;stroke-linejoin:round;stroke-width:2.4;fill:none}
+    .line,.panel{stroke:#6448c4}.panel{fill:#e8e4ff}.accent{stroke:#087c73;stroke-width:3}.dot{fill:#087c73}
+    .guide{stroke:#71819b;stroke-width:1.5;stroke-dasharray:4 5}
+    @media(prefers-color-scheme:dark){text{fill:#e5e9f9}.label,.dot{fill:#61d6c6}.line,.panel{stroke:#b9a7ff}.accent{stroke:#61d6c6}.panel{fill:#38335c}}
+  </style>
+  <path class="guide" d="M320 16V256M640 16V256"/>
+  <g transform="translate(160 0)">
+    <text class="label" y="23">01 / HAIR</text>
+    <path class="panel" d="M-61 61C-4 68 56 93 26 144Q4 187 49 213L36 218Q-53 196-36 140C-23 96-48 83-98 80Q-98 60-61 61Z"/>
+    <path class="line" d="M-98 80Q-54 76-61 61M-80 80C-32 84 20 101-3 146Q-21 187 42 216"/>
+    <path class="accent" d="M-52 90Q-17 87-18 71M-35 111Q7 114 14 92M-36 140Q-5 155 26 144M-35 176Q-8 185 20 166M-13 198Q4 201 29 195"/>
+    <path class="guide" d="M31 124L76 85"/><path class="panel" d="M43 69Q80 41 117 69Q78 61 43 69Z"/>
+    <text y="253">Path or profile?</text>
+  </g>
+  <g transform="translate(480 0)">
+    <text class="label" y="23">02 / VESSEL</text>
+    <path class="panel" d="M-24 54H24V65L20 68V95L53 125V198L47 207H-47L-53 198V125L-20 95V68L-24 65Z"/>
+    <path class="guide" d="M0 37V224M-52 125Q0 141 52 125M-52 198Q0 213 52 198"/>
+    <path class="accent" d="M47 207L53 198V125L20 95V68L24 65V54H15V78M-73 150C-112 187 118 188 77 149M77 149L78 163M77 149L92 154"/>
+    <g class="dot"><circle cx="53" cy="125" r="4"/><circle cx="20" cy="95" r="4"/><circle cx="24" cy="54" r="4"/></g>
+    <text y="253">Rim or lip?</text>
+  </g>
+  <g transform="translate(790 135)">
+    <text class="label" y="-112" x="10">03 / BLINK</text>
+    <circle class="panel" r="85"/><path class="guide" d="M0 0L68-51M0 0L68 51M0 0H85"/>
+    <path class="accent" d="M68-51V51M68 0H85"/><g class="dot"><circle cx="68" cy="-51" r="4"/><circle cx="68" cy="51" r="4"/><circle cx="68" r="4"/><circle cx="85" r="4"/></g>
+    <text x="-8" y="6">10 mm</text><text x="117" y="6">2 mm</text>
+    <text x="10" y="118">Chord or arc?</text>
+  </g>
+</svg>
