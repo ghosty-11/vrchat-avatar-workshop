@@ -18,6 +18,8 @@ For an original design, echo one [shape or accent from the wearer](../vaw-anime-
 
 ## Choose a construction route
 
+[Check the untextured silhouette](../vaw-mesh/references/form-and-paint.md) before engraving or painting. A cylinder can describe a round opening, but it doesn't define the shoulder, grip and base of a particular bottle. See [Yuriy Drobot's study of a brooch and lantern](https://80.lv/articles/creating-a-fantasy-character-with-a-whimsical-lantern-intricate-clothing) for how a small prop can support the overall design.
+
 ### Bottle, cup or vial
 
 1. Draw one open side profile in a plane through the local rotation axis. Place points at changes of slope: base, shoulder, neck, lip, inner return. For an open vessel, leave the mouth clear. If the viewer can see inside, continue down the inner wall to an inner floor. Don't create coincident inner and outer faces.

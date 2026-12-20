@@ -8,7 +8,7 @@ A field guide and agent skill pack for VRChat avatar work in Blender, GIMP and U
 
 Created by [@ghosty-11](https://github.com/ghosty-11).
 
-[Rain courier design lab](examples/rain-courier.md) · [Blender mesh lab](examples/mesh-lab.md) · [First toggle](docs/first-toggle.md) · [Setup](docs/setup.md) · [Troubleshooting](docs/field-notes.md) · [Agent instructions](WORKSHOP.md)
+[Rain courier design lab](examples/rain-courier.md) · [Blender mesh lab](examples/mesh-lab.md) · [First toggle](docs/first-toggle.md) · [Setup](docs/setup.md) · [Troubleshooting](docs/field-notes.md) · [Sources by lesson](docs/sources.md) · [Agent instructions](WORKSHOP.md)
 
 ## Start with the drawing
 
@@ -61,6 +61,7 @@ On a new or reimported Humanoid rig, check **Head → Jaw** even if Unity report
 | Design a character, outfit and prop that look like a set | [Anime art direction](skills/vaw-anime-design/SKILL.md) |
 | Understand hue, value, chroma and which accents stand out | [Color in context](skills/vaw-anime-design/references/color-and-value.md) |
 | Shape facial shadows, outlines and material highlights | [Cel shading](skills/vaw-cel-shading/SKILL.md) and [lighting tests](skills/vaw-cel-shading/references/light-test.md) |
+| Move from a rough blockout to a finished character | [Silhouette, sculpt, retopology and paint](skills/vaw-mesh/references/form-and-paint.md) |
 | Choose how much geometry a mesh needs | [Start with the fewest useful quads](skills/vaw-mesh/SKILL.md#start-with-the-fewest-useful-quads) |
 | Create clothing, shape folds or transfer weights across layers | [Garment construction](skills/vaw-garments/SKILL.md) |
 | Make a bottle, hairpin, buckle or hanging charm | [Prop and accessory modeling](skills/vaw-props/SKILL.md) |

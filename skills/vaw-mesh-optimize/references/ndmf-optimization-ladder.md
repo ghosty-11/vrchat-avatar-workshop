@@ -4,7 +4,7 @@ Reference companion to [vaw-mesh-optimize](../SKILL.md), synthesizing practical 
 
 ## Desktop Performance Rank Targets (Quick Reference)
 
-Verify exact current thresholds against your installed VRChat Avatars SDK (`AvatarPerformance.CalculatePerformanceStats`):
+Check the [VRChat performance rank tables](https://creators.vrchat.com/avatars/avatar-performance-ranking-system/) and verify the target platform with your installed Avatars SDK (`AvatarPerformance.CalculatePerformanceStats`):
 
 | Metric | Excellent | Good | Medium | Poor |
 | --- | --- | --- | --- | --- |

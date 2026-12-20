@@ -53,6 +53,8 @@ Test rest → rapid turn → stop → nod → crouch → recover. Look for an ex
 
 ## Further study
 
+[しぐにゃも's hair highlight study](https://signyamo.blog/liltoon_hl/) shows how vertex normals affect a MatCap band. For directional sheen instead of a painted band, compare [lilToon anisotropic reflections](https://lilxyzw.github.io/lilToon/ja_JP/reflections/anisotropy.html). Both sources are in Japanese. Check the installed shader before using a control.
+
 Artist workflows: [CG Cookie on primary and secondary shapes](https://blog.cgcookie.com/posts/how-to-model-hair-in-blender/), [六色 on mesh bangs](https://note.com/rikuhayasaka/n/n0ca6ed441394), [しぐにゃも on profile curves](https://signyamo.blog/3d_front_hair/), [みずの on back hair](https://note.com/mizunovrcnote/n/na0b76d8edb03) and [painted MatCap masks](https://note.com/mizunovrcnote/n/nbd1502d82389). The Japanese articles illustrate different solutions, not one required cross-section.
 
 Tool references checked 2026-12-20: Blender [profile, taper and tilt](https://docs.blender.org/manual/en/latest/modeling/curves/properties/geometry.html) and [resolution and twist](https://docs.blender.org/manual/en/latest/modeling/curves/properties/shape.html), [lilToon MatCap and UV1](https://lilxyzw.github.io/lilToon/ja_JP/reflections/matcap.html) and [VRChat PhysBones](https://creators.vrchat.com/common-components/physbones/).

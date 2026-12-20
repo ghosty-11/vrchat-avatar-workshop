@@ -18,6 +18,8 @@ For a concept-only request, work from the supplied references. Don't open a live
 
 ## Select by the evidence you need
 
+Use [sources by lesson](docs/sources.md) to check a technique against the original paper, artist demonstration or manual. Distinguish tool behavior from a workshop example when explaining a choice.
+
 For every new mesh or authorized rebuild, check density before final rigging and shape keys, even when the creator hasn't requested an optimization pass. This is a review step, not permission to simplify existing assets.
 
 | Question | Guide |

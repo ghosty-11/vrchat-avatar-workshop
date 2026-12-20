@@ -4,6 +4,8 @@
 
 Try these on scratch objects. You don't need an avatar, an add-on or a network connection. The numbers are controls from synthetic examples in Blender 5.3.1, not target budgets. Record the evaluated geometry after modifiers. In Blender, convert a duplicate to a mesh and use the statistics overlay. Keep the original curves editable.
 
+Blender references, checked 2026-12-20: [curve resolution](https://docs.blender.org/manual/en/latest/modeling/curves/properties/shape.html), [bevel profiles](https://docs.blender.org/manual/en/latest/modeling/curves/properties/geometry.html), [Screw](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/screw.html) and [shape key mixing](https://docs.blender.org/manual/en/latest/animation/shape_keys/introduction.html). The geometry and measurements here are workshop examples, not numbers from the manuals.
+
 ![Three checks: sweep and profile, a vessel revolved around its axis, and an eyelid chord crossing a circular eye](../art/mesh-lab.svg)
 
 ## 1. Which hair resolution should change?

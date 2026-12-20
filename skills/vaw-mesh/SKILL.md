@@ -13,6 +13,8 @@ For construction from a reference, use [garments](../vaw-garments/SKILL.md) for 
 
 ## Start with the fewest useful quads
 
+For new work, [test the silhouette, sculpt the form and plan the paint](references/form-and-paint.md). Use primitives for blockout, not as finished anatomy. Retopologize the approved sculpt for motion. When the shape and fit pass, try texture and material changes before adding geometry for surface detail.
+
 For every new mesh or authorized rebuild, start sparse. Keep the lightest layout that holds the reference silhouette, shading, fit and motion. Apply this rule to the mesh that will ship, not the sculpt you bake from. A high quad percentage says nothing about how many faces you need. Don't retopologize an existing asset during a fit, weight or material fix.
 
 1. **Block out the shape.** Mark the outlines, openings, contact edges and bend axes in several views. Start with broad quads between those landmarks. For a sweep, choose the cross-section and the number of rings separately. A strip between two equal rings costs one quad per side. Count both sides of a mirrored pair and all repeated parts before adding a ring everywhere.

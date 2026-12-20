@@ -2,6 +2,8 @@
 
 Technical reference for [vaw-humanoid-topology](../SKILL.md). Every pattern below targets real-time Linear Blend Skinning (LBS) in Unity/VRChat (`<= 4` bone weights per vertex) without relying on heavy corrective blendshapes to hide broken edge flow.
 
+The loop counts, clearances and poses here are workshop targets, not SDK requirements. For the design reasoning, see [Blender Studio on motion and articulation](https://studio.blender.org/blog/live-retopology-at-bcon22/) and Topology Guides on [bends](https://topologyguides.com/modeling-for-animation) and [hands](https://topologyguides.com/human-hand). Check the actual [Unity skinning limits](https://docs.unity3d.com/2022.3/Documentation/Manual/class-SkinnedMeshRenderer.html) on the imported avatar.
+
 ## 1. Joint-by-Joint Structural Targets
 
 | Zone | Primary motion | Required edge flow | Radial / loop minimums | Forbidden defects |

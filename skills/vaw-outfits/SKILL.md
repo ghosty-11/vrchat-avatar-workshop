@@ -11,6 +11,8 @@ If the item does not exist yet, start with [garment construction](../vaw-garment
 
 ## Choose one attachment method
 
+For the difference between attaching an object to one bone and merging a skinned outfit, see Modular Avatar's [advice for outfit creators](https://modular-avatar.nadena.dev/docs/distributing-prefabs/for-outfit-creators).
+
 | Item | First action | Stop condition |
 | --- | --- | --- |
 | Rigid pin, glasses or tool | Find the actual socket or mapped bone. Position a copy using front and grazing views. | Attachment intersects a moving surface, or a constraint already owns it. |

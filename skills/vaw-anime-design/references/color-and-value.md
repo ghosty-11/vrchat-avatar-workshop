@@ -17,7 +17,7 @@ A row of swatches can't tell you whether the eyes still stand out under the frin
 | Color key | A small painted study of the overall lighting and mood | Paint the same head and collar under daylight and warm indoor light. |
 | Ramp | A short sequence of tones for one material | Lay out light, first shadow and an optional deep accent side by side. |
 
-A picker's **HSL** (hue, saturation, lightness) or **HSV** (hue, saturation, value) slider is not a measurement of perceived brightness. If available, try **OKLCH** (lightness, chroma, hue) for variations that keep lightness more consistent. Check the converted sRGB result and the actual shader. A swatch outside the target display's color range may change on conversion.
+A picker's **HSL** (hue, saturation, lightness) or **HSV** (hue, saturation, value) slider is not a measurement of perceived brightness. If available, try [OKLCH (lightness, chroma, hue)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/oklch) for variations that keep lightness more consistent. Check the converted sRGB result and the actual shader. A swatch outside the target display's color range may change on conversion.
 
 ## Make three small trials
 

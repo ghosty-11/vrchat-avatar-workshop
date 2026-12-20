@@ -20,6 +20,8 @@ Start with the [anime design brief](../vaw-anime-design/SKILL.md). Treat the pro
 
 ## 2. Stylized Chibi Craft Standards (Blender 5.x)
 
+For an original organic character, [sculpt the primary forms and retopologize for motion](../vaw-mesh/references/form-and-paint.md). Turn off textures and inspect the skull, jaw, shoulders, thumb webs, knees and ankles from several angles. Replace stock shapes and abrupt joins before painting. Keep fine fabric texture in the maps, not in rows of geometry.
+
 Try rough [expression and pose studies](../vaw-humanoid-topology/references/patch-planning.md) before locking the body. For the costume, separate [cloth supports and folds](../vaw-garments/SKILL.md) from [rigid accessories and grip points](../vaw-props/SKILL.md). Use the reference design to choose proportions and footwear.
 
 For each part, [start with the fewest useful quads](../vaw-mesh/SKILL.md#start-with-the-fewest-useful-quads). Use the turntable to decide where the outline needs support. Test bends before committing to the final rig.

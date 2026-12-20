@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1040 630" role="img" aria-labelledby="title desc">
   <title id="title">Rain courier: one folded corner, three scales</title>
-  <desc id="desc">Original cel-shaded courier with a mint bob, tilted navy cap, coral scarf, blue rain cape and dark boots. The gold folded letter pin, cape point and satchel flap repeat the same diagonal. A close-up of the satchel shows a hand-sized handle and tab.</desc>
+  <desc id="desc">A mint-haired courier in a blue rain cape and fitted navy boots raises a gloved hand in a peace sign and carries a satchel by its handle. The gold letter pin, cape point and satchel flap repeat the same diagonal.</desc>
   <defs>
     <style>
       text{font-family:system-ui,sans-serif;fill:#231f38}.kicker{font:bold 14px monospace;letter-spacing:2px;fill:#414f81}.head{font-size:29px;font-weight:750}.note{font-size:17px}.fine{font:14px monospace;fill:#414f81}
@@ -10,7 +10,7 @@
       <path class="gold" d="M0 0H44V23L34 32H0Z"/><path class="inner" fill="#b9543e" d="M34 32V23H44Z"/><path class="inner" fill="none" d="M2 3L22 18 42 3"/><path class="cut paper" d="M5 4H36L22 8Z"/>
     </g>
     <g id="bag" class="art">
-      <path class="coat" d="M39 4V-8Q39-28 62-28H104Q127-28 127-8V5H115V-6Q115-16 102-16H64Q51-16 51-6V4Z"/>
+      <path class="coat" d="M39 4V-13Q39-35 62-35H104Q127-35 127-13V5H115V-11Q115-23 102-23H64Q51-23 51-11V4Z"/>
       <path class="deep" d="M7 3L158 2 176 20V99Q174 113 158 115H17L0 97Z"/>
       <path class="blue" d="M0 8Q0 0 9 0H151Q160 0 160 9V100Q160 106 151 106H10Q0 106 0 97Z"/>
       <path class="coat" d="M0 11H160V53L101 81H0Z"/>
@@ -31,34 +31,88 @@
   <rect width="1040" height="630" rx="24" fill="#f7f5eb"/>
   <path fill="#dce8e7" d="M24 24H475V606H24Z"/><circle fill="#f8f6ed" cx="244" cy="279" r="203"/>
   <path fill="none" stroke="#b6cfd1" stroke-width="1.6" d="M51 82l-14 36m70-70L91 89M432 92l-15 38m29 40-19 46M69 478l-21 53m387-89-17 42"/>
-  <ellipse cx="246" cy="572" rx="145" ry="14" fill="#bacfd3"/>
+  <ellipse cx="246" cy="570" rx="145" ry="14" fill="#bacfd3"/>
+  <path fill="#91afb9" d="M136 569q21-8 92-4l8 5q-41 8-100-1M282 569q40-9 94 0-40 8-94 0"/>
   <g transform="translate(248 0)" class="art">
     <path class="shade" d="M-103 159Q-134 204-100 244L-125 241Q-103 273-59 258L-75 281Q-45 278-19 254H57Q105 261 117 221L105 224Q127 184 96 138Z"/>
-    <path class="red" d="M-29 244Q-89 237-126 274Q-146 293-201 282L-184 315-203 330Q-141 344-101 300L-32 273Z"/>
-    <path class="coral" d="M-28 237Q-82 230-127 263Q-154 283-184 273L-173 298-192 308Q-148 320-110 287L-24 261Z"/>
-    <path class="skin" d="M-70 385L-52 466-61 521-25 524-7 458-5 390ZM11 392L30 462 43 523 79 516 68 456 72 387Z"/>
-    <path class="cut" fill="#ea9a89" d="M-69 390L-62 436-10 429-5 393ZM12 393L21 433 70 427 71 391Z"/>
-    <path class="coat" d="M-60 452L-19 458-26 525Q-16 552-24 568H-104Q-111 549-83 540L-66 523ZM28 460L71 451 81 516 112 539Q124 550 117 562L47 568Q36 557 40 525Z"/>
-    <path class="ink" d="M-105 559L-23 558V571H-106ZM45 556L118 550 119 565 45 570Z"/>
-    <path class="cape" d="M-61 447L-16 453-19 472-65 465ZM23 453L72 445 75 463 27 472Z"/>
-    <path class="cape cut" d="M-86 549L-68 537-49 540ZM58 537L75 534 91 543Z"/>
+    <g id="boots">
+      <path class="skin" d="M-70 397Q-62 430-59 455L-14 460Q-11 437-8 400ZM12 397Q18 425 27 460L69 454Q68 431 73 396Z"/>
+      <path class="cut" fill="#ea9a89" d="M-65 412L-60 435Q-37 434-19 431L-15 452-10 414ZM18 414L24 438Q46 435 59 430L67 447 68 407Z"/>
+      <path class="coat" d="M-61 454C-63 475-60 493-67 517L-65 522Q-71 531-91 537C-102 541-107 547-105 560Q-78 566-50 561L-24 562C-18 548-24 537-25 526L-23 518Q-22 492-13 461Z"/>
+      <path class="deep cut" d="M-61 461L-60 469Q-45 475-27 474L-31 505-28 517-47 524-30 525Q-37 544-60 548L-103 555-102 561-25 561Q-22 545-27 525L-25 518Q-24 494-15 462Z"/>
+      <path class="blue cut" d="M-57 471Q-59 498-63 516L-53 511-46 474ZM-92 541Q-81 539-69 531L-55 532Q-66 540-92 545Z"/>
+      <path class="inner" fill="none" d="M-64 522L-53 526M-77 535Q-66 538-63 551M-27 535Q-37 540-37 554"/>
+      <path class="ink" d="M-106 554Q-85 560-55 555L-24 554V568H-46L-49 564Q-70 571-99 567Q-108 566-106 554Z"/>
+      <path class="inner" fill="none" stroke="#6279ac" d="M-100 559Q-79 562-55 558"/>
+      <path class="cape" d="M-63 444Q-37 451-9 449L-11 466Q-38 469-65 460Z"/>
+      <path class="blue cut" d="M-26 452L-11 451-13 464-28 465Z"/>
+      <path class="inner" fill="none" stroke="#fff2cf" d="M-59 450Q-43 454-32 454"/>
+      <path class="coat" d="M24 462Q30 490 36 517L39 524C36 535 33 549 38 562L64 561Q94 565 118 559C121 549 116 544 105 538Q89 532 80 521L81 515Q73 481 72 452Z"/>
+      <path class="deep cut" d="M26 463L37 514 49 519 39 520 44 524Q38 539 40 557L117 557Q108 551 91 550L62 547 55 528 44 521 37 472Q53 472 73 463L70 454Z"/>
+      <path class="blue cut" d="M42 475L46 510 57 516 51 472ZM67 534Q79 536 87 539L109 547Q91 545 74 544Z"/>
+      <path class="inner" fill="none" d="M79 521L67 525M90 535Q82 538 78 552M38 535Q48 540 48 554"/>
+      <path class="ink" d="M37 554L65 555Q97 558 119 553Q122 565 111 567Q82 570 62 564L59 568H38Z"/>
+      <path class="inner" fill="none" stroke="#6279ac" d="M65 558Q94 561 113 557"/>
+      <path class="cape" d="M21 449Q48 450 73 443L76 459Q53 467 24 466Z"/>
+      <path class="blue cut" d="M61 448L72 445 74 458 64 460Z"/>
+      <path class="inner" fill="none" stroke="#fff2cf" d="M27 454Q42 454 53 452"/>
+    </g>
     <path class="deep" d="M-57 287L-109 389Q-96 425-4 425Q80 428 111 401L57 283Z"/>
     <path class="coat" d="M-63 266L-67 312-103 397Q-62 420-10 411L14 381 29 411Q87 409 108 389L69 303 61 268Z"/>
-    <path class="cut deep" d="M-70 327L-25 339-62 404-26 378 1 415 23 330 90 343 72 300Z"/>
+    <path class="cut deep" d="M-70 327L-25 339-62 404-26 378 1 415 23 330 83 342 67 300Z"/>
     <path class="inner" fill="none" stroke="#fff2cf" d="M-94 390Q-60 405-16 401L-3 387M35 401L61 398"/>
-    <path class="cape" d="M-53 260Q-83 231-111 211L-135 229Q-100 304-62 314ZM55 253Q87 272 119 334L97 362 50 322Z"/>
-    <path class="blue" d="M-125 246L-146 222-112 193-93 214ZM91 324L123 314 138 342 106 362Z"/>
-    <path class="paper" d="M-138 213Q-164 212-166 195L-162 184-184 153Q-187 144-177 146L-154 170-163 134Q-162 124-153 131L-139 163-133 154Q-125 149-121 159L-119 177Q-108 175-111 188L-116 202Z"/>
-    <path class="inner" fill="none" d="M-162 184Q-148 174-137 186L-119 177M-139 163L-135 181"/>
+    <g id="greeting">
+      <path class="cape" d="M-60 257Q-94 260-116 305L-133 253-173 263Q-171 304-158 327Q-147 347-130 347Q-114 349-98 335L-59 302Z"/>
+      <path class="cut blue" d="M-165 270Q-146 279-131 263L-140 291-131 285Q-137 303-118 324L-108 300-83 281-78 316-105 338Q-135 355-152 332L-135 335-145 329Q-118 340-128 325L-145 300-149 307Z"/>
+      <path class="inner" fill="none" d="M-116 305Q-111 317-123 330M-151 291L-145 300-149 307"/>
+      <g transform="translate(-159 217) rotate(-8)">
+        <path class="paper" d="M-13 34L-15 24Q-29 14-29-3L-28-10Q-27-18-20-16L-17-15Q-16-22-10-21L-25-57C-28-65-17-69-13-61L2-28Q4-23 6-29L17-62C20-71 32-68 29-58L19-15Q29-7 25 7Q24 15 15 23L14 34Z"/>
+        <path class="cut" fill="#d5aeae" d="M-27-1Q-24 13-7 18Q8 23 23 8Q20 18 13 22L12 31-11 32-14 23Q-27 12-27-1Z"/>
+        <path class="inner" fill="none" d="M-17-15L-14-2Q-13 5-20 4Q-24 3-25-4M-10-21Q-6-21-5-15L-3-6M-14-2Q-13 2-9 2"/>
+        <path class="paper inner" d="M21-9Q14-16 7-11L-8-4C-14 0-9 9-1 7L9 4Q4 10 5 15"/>
+        <path class="cut" fill="#d5aeae" d="M-9 1Q-5 5 0 3L11 0 9 3-2 6Q-8 7-9 1Z"/>
+      </g>
+      <path class="blue" d="M-178 242Q-156 244-135 232L-125 259Q-145 273-174 272Z"/>
+      <path class="cut deep" d="M-141 237L-136 235-127 258Q-132 262-139 264L-146 263Z"/>
+      <path class="inner" stroke="#fff2cf" fill="none" d="M-171 249Q-155 249-142 243"/>
+    </g>
+    <g id="carrying-arm">
+      <path class="cape" d="M57 257Q94 248 119 273Q141 298 151 316L157 321Q168 340 166 355L128 363Q116 351 112 329L76 308Z"/>
+      <path class="blue cut" d="M79 308L93 275Q109 281 117 301L130 315 121 313Q139 326 150 352L128 360Q117 345 113 328Z"/>
+      <path class="inner" fill="none" d="M112 329L110 319 120 324M151 316L145 314"/>
+    </g>
     <path class="cape" d="M-18 225Q-80 230-100 290L-33 328 0 305 31 339 102 295Q90 245 28 225Z"/>
     <path class="cut blue" d="M-86 276L-33 311-12 271-36 325-97 289ZM2 301L33 293 70 260 40 306 99 293 31 337Z"/>
     <path fill="none" class="inner" stroke="#fff2cf" d="M-90 287L-33 319-1 295 33 329 94 292"/>
-    <path class="deep" d="M-50 234L-64 241 51 363 65 353Z"/>
-    <use xlink:href="#bag" transform="translate(38 348) rotate(-8) scale(.67)"/>
-    <path class="paper" d="M103 343Q93 349 97 361L109 370Q126 370 129 354L126 344 119 339Z"/><path class="inner" fill="none" d="M105 355L109 365M113 352L117 363M121 351L123 359"/>
-    <path class="coral" d="M-56 224Q-11 243 34 219L57 238Q40 264 4 269L-19 284-61 258Z"/>
-    <path class="red cut" d="M-53 239Q-14 258 39 240Q22 256-19 260L-11 275-50 258Z"/>
-    <circle class="gold" cx="-4" cy="272" r="10"/><path class="inner" fill="none" d="M-9 272h10"/>
+    <path class="deep" d="M-50 234L-64 241Q3 327 84 422L95 412Q19 318-50 234Z"/>
+    <path class="inner" fill="none" stroke="#414f81" d="M-34 267Q12 323 83 411"/>
+    <g id="satchel-grip" transform="translate(151 392) rotate(3)">
+      <path class="paper" d="M-18-27L12-28 13-6-12 5-18 7Q-24 12-26 7Q-28 1-26-5L-20-15Z"/>
+      <use xlink:href="#bag" transform="scale(.71) translate(-83 29)"/>
+      <path class="gold" d="M-70 19L-64 13Q-62 11-59 14L-51 23Q-50 25-52 27L-59 32Q-61 34-63 31L-71 23Q-72 21-70 19Z"/>
+      <path class="inner" stroke="#231f38" fill="none" d="M-65 24L-59 19"/>
+      <path class="paper" d="M-18-29L12-30Q13-21 19-15Q23-11 23-5V3Q23 10 14 8Q11 14 4 11Q-2 16-7 11Q-16 14-18 6L-19-3Q-24 1-28-3Q-30-6-26-10L-20-17Z"/>
+      <path class="cut" fill="#d5aeae" d="M-17-21L11-26 17-15 6-17-10-12-24-6ZM-15 2Q4 8 21 0V5L16 7 13 6 10 10 4 9-2 12-8 9-14 10Z"/>
+      <path class="inner" fill="none" d="M-19-3Q-16-10-8-8Q-1-12 4-8Q9-11 15-7Q19-8 22-5M-8-8Q-10 0-7 11M4-8Q2 3 4 11M15-7Q13 1 14 8"/>
+    </g>
+    <path class="blue" d="M120 349Q145 349 167 338L174 364Q152 375 128 375Z"/>
+    <path class="deep cut" d="M123 351L137 350 143 373 129 373Z"/>
+    <path class="inner" stroke="#fff2cf" fill="none" d="M136 367Q152 365 167 359"/>
+    <g id="neckerchief" transform="scale(-1 1)">
+      <path class="red" d="M-48 213Q-4 197 42 218Q63 225 56 246L41 257-41 262Q-70 247-48 213Z"/>
+      <path class="coral" d="M-54 226Q-23 242 37 220L52 221Q59 233 55 245L48 248Q45 265 11 267Q-6 273-47 264L-58 246Z"/>
+      <path class="red cut" d="M-48 246Q5 261 48 234Q26 256-11 256L-33 254Q-13 264 21 265Q-9 272-45 262Z"/>
+      <path class="inner" fill="none" d="M48 248Q31 258 11 259"/>
+      <path class="cut" fill="#ff9a76" d="M36 242Q21 250-9 249Q22 254 36 242Z"/>
+      <path class="coral" d="M-43 257Q-69 221-119 246Q-161 267-199 230L-191 253-208 259Q-157 299-111 272Q-74 251-47 269Z"/>
+      <path class="red cut" d="M-47 260Q-71 234-124 262Q-171 284-200 258Q-158 292-112 270Q-75 250-47 267Z"/>
+      <path class="coral" d="M-47 255Q-77 265-76 296L-65 290-54 300Q-60 285-39 265Z"/>
+      <path class="red cut" d="M-50 262Q-67 274-65 288L-74 294Q-73 275-50 262Z"/>
+      <path class="coral" d="M-53 248Q-42 244-31 251L-25 262Q-31 276-51 275Q-62 264-53 248Z"/>
+      <path class="red cut" d="M-55 259Q-48 254-32 253Q-45 257-52 269L-47 273-53 270Z"/>
+      <circle class="gold" cx="-40" cy="261" r="7.8"/>
+      <path class="paper cut" d="M-42 257Q-37 254-35 260Z"/>
+    </g>
     <g transform="translate(-5 164) rotate(-6)">
       <path class="mint" d="M-102-26Q-98-112 2-107Q94-113 107-20L110 40 127 48Q103 70 75 59L85 78Q32 76 22 48H-39Q-66 88-107 60L-92 54Q-118 38-102-26Z"/>
       <path class="shade cut" d="M-94 17L-81 28-86 49-46 54-66 70Q-110 50-94 17M91 11Q82 51 121 49Q100 61 87 56L87 69 57 53Z"/>
@@ -69,13 +123,21 @@
       <path stroke="#ea9a89" fill="none" d="M-59 33l-4 5m10-4-3 5m102-5-3 5m9-7-3 6"/>
       <path class="mint" d="M-95-33Q-77-80-21-76L70-66Q103-50 96 15L86 46 99 58Q70 63 60 39L65 14 48-25 47-8Q27-13 17-34L9-9-6 0-5-18Q-22-6-44-11L-26-41Q-48-18-62-15L-76 21-68 54Q-98 45-99 4Z"/>
       <path class="cut shade" d="M-91-28L-62-41-34-34-13-43 0-36 32-40 65-19 62-33 94 11 89-47-39-69Z"/>
-      <path class="cut paper" d="M-85-18L-70-29-62-27-77-15ZM-58-27L-37-35-42-26-62-21ZM-25-30L-11-34-13-27-30-24ZM4-31L24-33 30-28 8-24ZM36-30L53-25 59-18 43-21Z"/>
+      <path class="cut paper" d="M-92-10L-82-18-77-17-85-10ZM-78-11L-69-19-60-19-69-13ZM18-29L23-30 30-24 23-25ZM30-34L39-35 44-27 36-29Z"/>
       <path class="inner" fill="none" d="M-86 4Q-89 27-81 40M75-2Q86 18 77 34M30-43Q34-26 42-19"/>
-      <path class="coat" d="M-97-45Q-107-68-69-92Q-15-125 40-116Q106-111 111-64L86-38Q16-75-97-45Z"/>
-      <path class="blue cut" d="M-96-52Q-60-111 38-112Q20-101 13-82L-5-90-12-73Z"/>
-      <path class="deep" d="M-96-53Q-48-79 94-59L88-37Q32-50-19-47L-104-32Z"/>
-      <path class="inner" stroke="#ffbc57" fill="none" d="M-92-48Q-43-69 77-55"/>
-      <use xlink:href="#seal" transform="translate(54 -63) rotate(12) scale(.87)"/>
+      <g id="post-cap">
+        <path class="coat" d="M-99-37C-122-64-94-91-64-104Q-32-119 9-116C60-115 105-96 109-65Q111-48 94-33Q3-67-99-37Z"/>
+        <path class="blue cut" d="M-101-52Q-102-82-54-104Q-24-115 7-114Q-25-109-43-81L-35-84-43-74Q-77-67-101-52Z"/>
+        <path class="deep cut" d="M47-104Q85-89 84-68L73-75 72-68 51-64 91-36Q117-56 99-79Q82-96 47-104Z"/>
+        <path class="inner" fill="none" d="M-64-56Q-54-102 5-115Q43-103 52-63"/>
+        <ellipse class="blue" cx="6" cy="-116" rx="9" ry="3.5"/>
+        <path class="deep" d="M-100-50Q-14-96 96-53L94-28Q21-63-99-28Z"/>
+        <path class="inner" stroke="#ffbc57" fill="none" d="M-95-47Q-14-88 90-50"/>
+        <path class="ink" d="M-99-33Q-36-62 64-43Q10-29-46-24Q-85-19-99-33Z"/>
+        <path class="blue" d="M-102-37Q-41-67 65-45Q19-49-33-33Q-80-18-102-37Z"/>
+        <path class="cut cape" d="M-96-36Q-73-46-39-48L-62-44-71-38Z"/>
+        <use xlink:href="#seal" transform="translate(57 -58) rotate(13) scale(.84)"/>
+      </g>
     </g>
   </g>
   <g transform="translate(520 0)">

@@ -2,7 +2,7 @@
 
 [Workshop home](../README.md) · [Art direction](../skills/vaw-anime-design/SKILL.md) · [Cel shading](../skills/vaw-cel-shading/SKILL.md) · [Mesh exercises](mesh-lab.md)
 
-**Brief:** Design a quick, cheerful letter carrier for a rainy port. The wearer waves with one hand and carries a satchel with the other. The character should still read as a courier when the bag is hidden. Keep the eyes clear in conversation.
+**Brief:** Design a quick, cheerful letter carrier for a rainy port. The wearer raises a peace sign with one hand and carries a satchel with the other. The character should still read as a courier when the bag is hidden. Keep the eyes clear in conversation.
 
 These original drawings are design targets. They are not captures of a rigged model. You can try the first three studies on paper or in GIMP before opening Blender.
 
@@ -13,7 +13,7 @@ These original drawings are design targets. They are not captures of a rigged mo
 Draw three small figures in the same stance with the same head size. Fill each with one solid color. Try these alternatives:
 
 - **Long poncho:** Take the hem to the boots. Check whether it hides the elbow and merges with the bag. Keep it if shelter matters more than a quick gesture.
-- **Short cape:** Move the widest point to the shoulders and cut the hem above the wrist. Give the scarf a directional tail. Leave space between the waving hand and the cap.
+- **Short cape:** Move the widest point to the shoulders and cut the hem above the wrist. Give the scarf a directional tail. Leave space between the raised hand and the cap.
 - **Oversized cargo:** Keep the short cape but make the bag nearly as wide as the torso. Does the viewer see a parcel first or a face first? Set the bag aside and compare the figure again.
 
 The sheet uses the second version. It leaves space for a readable hand gesture. The other versions are exercises, not mistakes. If the brief changes to a courier struggling with a heavy parcel, try the third version again.
@@ -54,7 +54,7 @@ In a duplicate scene, reproduce the design with [one light at a time](../skills/
 Run this sequence on a working copy. Record results on the [test card](../templates/test-card.md):
 
 1. Stand with the bag off. Check the cap, cape point and scarf at full-body distance.
-2. Wave, blink halfway and smile. Inspect the gap at the temple and the shadow crossing the eye.
+2. Raise the peace sign, blink halfway and smile. Follow the bent arm from shoulder to wrist. Inspect the gap at the temple and the shadow crossing the eye.
 3. Show the bag, close the grip, tilt the wrist and look down from the wearer's view. Check the tab, fingers, strap and cuff.
 4. Sit, turn, stand and release. Let the hair and scarf settle. Hide the bag. Check that the hand returns to its normal pose and that bag-only effects stop.
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 367" role="img" aria-labelledby="title desc">
   <title id="title">Silhouette, shadow shape and final cel treatment</title>
-  <desc id="desc">The same face under one high left light. Busy cheek shadows clutter the eye in the first version. Removing all shading hides the nose and hair depth in the second. In the last version a grouped jaw shadow and a narrow cast shadow frame the eyes without covering them.</desc>
+  <desc id="desc">Three identical faces, lines and hair highlights under one high left light. Jagged shadows compete with an eye, then no face shadow leaves the nose flat. In the last version a grouped cheek shadow and a narrow fringe shadow frame the eyes without covering them.</desc>
   <defs>
     <style>text{font:16px system-ui,sans-serif;fill:#231f38;text-anchor:middle}.label{font:bold 14px monospace;letter-spacing:1px;fill:#414f81}.head{font-size:19px;font-weight:bold}.line{fill:none;stroke:#231f38;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}</style>
     <g id="base">
@@ -29,16 +29,16 @@
   <g transform="translate(170 159)">
     <use xlink:href="#base"/><path fill="#ea9a89" d="M-70 3L-44-13-40-6-24-9-13 20 9 2 3 19 24-19 58 6 68 0 68 36 38 64 31 52 16 66 8 43-6 45 2 34-4 18-21 35-31 31-37 47-55 32Z"/>
     <use xlink:href="#eyes"/><path fill="#af3354" opacity=".55" d="M25-7L53-15 67 21 55 42 46 13 40 17Z"/>
-    <use xlink:href="#locks"/><use xlink:href="#shine"/><path class="line" d="M-82-37L-77 15-75 34M-69-45L-62-22M-23-43L-33-25M17-44L12-25M57-39L75 1 77 32M82-28L85 4"/>
-    <text class="head" y="149">Too many edges</text><text y="176">The eye competes with the shadow.</text>
+    <use xlink:href="#locks"/><use xlink:href="#shine"/>
+    <text class="head" y="149">Fragmented shadows</text><text y="176">The eye competes with the shadow.</text>
   </g>
   <g transform="translate(500 159)">
-    <use xlink:href="#base"/><use xlink:href="#eyes"/><use xlink:href="#locks"/>
-    <text class="head" y="149">All shadows removed</text><text y="176">The nose and fringe lose depth.</text>
+    <use xlink:href="#base"/><use xlink:href="#eyes"/><use xlink:href="#locks"/><use xlink:href="#shine"/>
+    <text class="head" y="149">No face shadow</text><text y="176">The nose and fringe lose depth.</text>
   </g>
   <g transform="translate(830 159)">
     <use xlink:href="#base"/><path fill="#ea9a89" d="M-65-16L-35-20-45-9-24-8-10-15-9 0 11-7 22-25Q42-10 56-14L59 14Q65 49 24 73Q62 59 71 33L72-37-60-42ZM6 27L13 39 4 41Z"/>
-    <use xlink:href="#eyes"/><use xlink:href="#locks"/><path fill="#408d9d" d="M63-35Q83-9 68 36L87 58Q76 27 91 0L82-42Z"/><use xlink:href="#shine"/>
+    <use xlink:href="#eyes"/><use xlink:href="#locks"/><use xlink:href="#shine"/>
     <text class="head" y="149">Grouped shadows</text><text y="176">The cheek turns; the eyes stay clear.</text>
   </g>
 </svg>
