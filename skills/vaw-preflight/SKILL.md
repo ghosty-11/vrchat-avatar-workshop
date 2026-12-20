@@ -7,6 +7,8 @@ description: "Use before VRChat avatar work to confirm the project, descriptor, 
 
 Start read-only. Ask what the user wants changed and what must remain identical. If the task is inspection, stop after the inventory. No application, plug-in or assistant is mandatory for this procedure.
 
+For original artwork, confirm the [style brief](../vaw-anime-design/SKILL.md) before modeling. For a repair, record the existing look as a protected behavior. A concept study does not require opening an avatar project.
+
 ## Locate the target
 
 1. In Unity, record the active project, scene, unsaved state, selected object and platform. With a bridge, request a read-only project summary first and pass an explicit project selector every time. Stop if target identity changes or import, compilation, building or publishing is in progress.

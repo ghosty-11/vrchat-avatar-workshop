@@ -1,14 +1,20 @@
 # VRChat Avatar Workshop
 
-**Make one change to an avatar. Know what else it affects. Prove you can undo it.**
+**Design anime characters, model their outfits and props, and keep the cel-shaded look in motion.**
 
-![Workshop drawing of a jacket, its articulated cord and a matching visibility toggle](art/workshop.svg)
+![Original rain courier design with a folded-letter motif on the cap, cape and satchel](skills/vaw-anime-design/references/courier.svg)
 
-A field guide and agent skill pack for creating, customizing and optimizing VRChat avatars across Blender, GIMP and Unity. Start with a handmade rig, a licensed base, a standalone accessory or an existing project. No particular skeleton, mesh name, shader, processor or AI subscription is required.
+A field guide and agent skill pack for VRChat avatar work in Blender, GIMP and Unity. Start with a drawing, a licensed base or an existing project. The art lessons focus on anime and chibi characters. The rig, prefab, motion and optimization checks work with other styles too. No particular skeleton, mesh name, shader, processor or AI subscription is required.
 
 Created by [@ghosty-11](https://github.com/ghosty-11).
 
-[First toggle tutorial](docs/first-toggle.md) · [Blender mesh lab](examples/mesh-lab.md) · [Connect your tools](docs/setup.md) · [Troubleshooting](docs/field-notes.md) · [Agent instructions](WORKSHOP.md)
+[Rain courier design lab](examples/rain-courier.md) · [Blender mesh lab](examples/mesh-lab.md) · [First toggle](docs/first-toggle.md) · [Setup](docs/setup.md) · [Troubleshooting](docs/field-notes.md) · [Agent instructions](WORKSHOP.md)
+
+## Start with the drawing
+
+In the [rain courier design lab](examples/rain-courier.md), one folded corner becomes a cap pin, a cape and a satchel. Try the [GIMP palette](skills/vaw-anime-design/references/rain-courier.gpl), see why a gold pin disappears against mint hair in grayscale, and compare three ways to shade the same face. The drawing exercises need no avatar or Unity project.
+
+![A comparison of busy, flat and grouped cel shadows on the same face](skills/vaw-cel-shading/references/shadow-study.svg)
 
 ## Start in five minutes
 
@@ -52,6 +58,9 @@ On a new or reimported Humanoid rig, check **Head → Jaw** even if Unity report
 | Symptom or goal | Start here |
 | --- | --- |
 | Several avatars share the same scene or assets | [Identify the target and owners](skills/vaw-preflight/SKILL.md) |
+| Design a character, outfit and prop that look like a set | [Anime art direction](skills/vaw-anime-design/SKILL.md) |
+| Understand hue, value, chroma and which accents stand out | [Color in context](skills/vaw-anime-design/references/color-and-value.md) |
+| Shape facial shadows, outlines and material highlights | [Cel shading](skills/vaw-cel-shading/SKILL.md) and [lighting tests](skills/vaw-cel-shading/references/light-test.md) |
 | Choose how much geometry a mesh needs | [Start with the fewest useful quads](skills/vaw-mesh/SKILL.md#start-with-the-fewest-useful-quads) |
 | Create clothing, shape folds or transfer weights across layers | [Garment construction](skills/vaw-garments/SKILL.md) |
 | Make a bottle, hairpin, buckle or hanging charm | [Prop and accessory modeling](skills/vaw-props/SKILL.md) |

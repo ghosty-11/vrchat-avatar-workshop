@@ -7,6 +7,8 @@ description: "Use to model VRChat props and accessories in Blender: bottles, han
 
 For an existing item, use [attachment](../vaw-outfits/SKILL.md) or [controls](../vaw-controls/SKILL.md). For original geometry, use a private copy of the actual hand, hair or garment as a scale reference. Keep the reference out of the prop export.
 
+For an original design, echo one [shape or accent from the wearer](../vaw-anime-design/SKILL.md) in a functional part such as a clasp. Compare the [material highlights](../vaw-cel-shading/SKILL.md) with the costume. Check the prop in the hand and next to the face, not only on a turntable.
+
 ## Establish the fit
 
 1. Save a fixed view beside the reference. Block the outline in front and profile. Compare the silhouette at the distance where another person will see it, not only in a modeling close-up.

@@ -16,6 +16,18 @@ Copy into a private workspace. Record unknowns explicitly. Use neutral aliases i
 | Recovery | Snapshot, files and metadata needed, restore procedure and owner |
 | Stop if | Ambiguous target, changed dependencies, missing permissions or failed baseline |
 
+## Style card for design work
+
+Skip this section for technical repairs. Use the [rain courier study](../examples/rain-courier.md) for a worked example.
+
+- Role, action and two recognizable cues without optional items:
+- Reference facts, proposed additions and features to preserve:
+- Main shape, contrasting shape, repeated motif and deliberate gaps:
+- First and second focal points at full figure, conversation distance and close-up:
+- Local colors, first shadows, accent placement and a weak edge to test in grayscale:
+- Outer and internal line weights, materials, highlight behavior and lighting cases:
+- Rejected alternative, reason and the motion most likely to break the design:
+
 ## Proposed trial
 
 - Current evidence and suspected cause:

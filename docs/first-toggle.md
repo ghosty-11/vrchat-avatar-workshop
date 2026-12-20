@@ -33,3 +33,5 @@ This is a root-relative test, not a wearable attachment. You can later parent a 
 - **Rollback:** revert the test instance or reopen the untouched scene. Confirm the previous controller, menu and parameters are assigned. Keep any shared resources. Remove only trial files you created and no longer reference.
 
 For a wearable prop with physics, use the [lantern example](../examples/lantern.md) before extending this switch.
+
+![A jacket, its articulated cord and the switch linking visibility and motion](../art/workshop.svg)

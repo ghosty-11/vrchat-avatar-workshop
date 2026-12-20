@@ -17,6 +17,8 @@ Confirm the exact target and the creator's definition of done. Require a baselin
 
 | Change | Minimum challenge |
 | --- | --- |
+| Anime design | Compare the thumbnail, conversation view and grayscale study. Hide the main removable item. Can you still identify the character? |
+| Cel shading | Move the light, then the camera, then the head separately. Include a half-blink and compare the [lighting cases](../vaw-cel-shading/references/light-test.md). |
 | Outfit or prop | Turn, bend, reach, crouch, sit, stand and toggle while moving. |
 | New mesh or retopology | Compare wireframes and shaded silhouettes from matching angles. Check the tightest bend and contact edge. Record which loops you removed or why the remaining loops matter. Report source quads and the actual exported triangle and vertex counts separately. |
 | Mesh or UV | Check slider endpoints and midpoints, expression extremes, close seams and distant mips. |

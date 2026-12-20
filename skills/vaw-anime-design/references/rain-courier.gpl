@@ -1,0 +1,20 @@
+GIMP Palette
+Name: Rain courier - local and shadow pairs
+Columns: 2
+# Each row pairs the drawing's local color with its first shadow.
+ 52  52  84	Coat
+ 36  35  62	Coat shadow
+ 98 121 172	Cape
+ 65  79 129	Cape shadow
+115 216 204	Hair
+ 64 141 157	Hair shadow
+255 242 207	Trim
+213 174 174	Trim shadow
+252  89  77	Scarf
+175  51  84	Scarf shadow
+255 188  87	Brass
+185  84  62	Brass shadow
+255 220 191	Skin
+234 154 137	Skin shadow
+ 35  31  56	Line
+ 85  57  84	Soft line

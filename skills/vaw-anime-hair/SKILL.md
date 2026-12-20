@@ -11,6 +11,8 @@ Pair with [vaw-chibi-character](../vaw-chibi-character/SKILL.md) when building f
 
 ## 1. Plan the silhouette
 
+Use the [design brief](../vaw-anime-design/SKILL.md) to choose which gaps frame the face. Test the [fringe shadow](../vaw-cel-shading/SKILL.md) before adding small locks.
+
 For mesh bangs, curve sweeps, nape fit or a broken highlight, follow [hair construction and troubleshooting](references/hair-construction.md). Match the bare head and haircut in orthographic views. Treat the following chibi proportions, lock counts and clearances as starting examples, not requirements for other designs:
 
 - **Front mochi-oval ratio:** `W / H = 1.12–1.18` (`H` = chin to bare crown); eye centers sit **55–62% down from crown** (lower half) with soft full lower cheeks and a gentle chin.

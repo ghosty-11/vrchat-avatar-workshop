@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 367" role="img" aria-labelledby="title desc">
+  <title id="title">Silhouette, shadow shape and final cel treatment</title>
+  <desc id="desc">The same face under one high left light. Busy cheek shadows clutter the eye in the first version. Removing all shading hides the nose and hair depth in the second. In the last version a grouped jaw shadow and a narrow cast shadow frame the eyes without covering them.</desc>
+  <defs>
+    <style>text{font:16px system-ui,sans-serif;fill:#231f38;text-anchor:middle}.label{font:bold 14px monospace;letter-spacing:1px;fill:#414f81}.head{font-size:19px;font-weight:bold}.line{fill:none;stroke:#231f38;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}</style>
+    <g id="base">
+      <path d="M-89 44Q-112-39-56-70Q17-108 80-62Q106-28 92 43L109 64 84 60 90 81Q20 95-42 78L-88 79-79 60-104 68Z" fill="#408d9d" stroke="#231f38" stroke-width="3"/>
+      <path d="M-27 53L-30 98H29L26 48Z" fill="#ea9a89" stroke="#231f38" stroke-width="3"/>
+      <path d="M-46 80Q-8 104 40 77L54 96Q-2 130-57 96Z" fill="#fc594d" stroke="#231f38" stroke-width="3"/>
+      <path id="face" d="M-73-33Q-86 26-55 54Q-20 82 7 82Q64 68 75 29L72-38Z" fill="#ffdcbf" stroke="#231f38" stroke-width="3"/>
+    </g>
+    <g id="eyes">
+      <path fill="#fffaf0" d="M-56 5Q-39-7-15 2Q-10 28-35 32Q-50 30-56 5M18 3Q36-9 58 2Q55 30 39 31Q18 32 18 3"/>
+      <path fill="#231f38" d="M-48 1Q-53 29-34 29Q-17 28-22 0ZM24 1Q20 29 38 29Q52 29 51-1Z"/>
+      <path fill="#ffbc57" d="M-45 16Q-36 23-25 16Q-33 37-45 16M28 17Q39 23 48 16Q41 36 28 17"/>
+      <path fill="#231f38" d="M-63-2L-56 0Q-35-11-14 3L-13 8Q-29-2-53 8L-57 16ZM16 6Q31-10 56-3L64-8 57 13 54 4Q29-2 17 10Z"/>
+      <circle fill="white" cx="-28" cy="7" r="4"/><circle fill="white" cx="44" cy="6" r="4"/>
+      <path class="line" d="M-53-13Q-40-21-26-14M22-15Q33-21 50-16M-6 55Q4 62 17 52"/>
+    </g>
+    <g id="locks">
+      <path d="M-81 53Q-119-43-61-75Q35-124 85-51Q107-13 85 48L95 62Q71 57 65 34L60-23 45-36 47-19Q31-22 20-40L14-18-6-4-1-24Q-20-10-37-15L-28-39-58-23-64 25-54 59-72 49-68 66Z" fill="#73d8cc" stroke="#231f38" stroke-linejoin="round" stroke-width="3"/>
+      <path fill="#343454" stroke="#231f38" stroke-width="3" d="M-91-46Q-95-99-6-103Q73-111 95-67L82-46Q19-68-91-46Z"/>
+      <path class="line" d="M-88-54Q-3-75 87-55" stroke-width="2"/>
+    </g>
+    <g id="shine"><path fill="#fff2cf" d="M-84-30L-65-40-47-39-54-34-72-33-83-24ZM-39-42L-12-47-22-39-43-36ZM-4-48L32-46 41-39 9-43ZM52-43L71-38 78-30 60-37Z"/></g>
+  </defs>
+  <rect width="1000" height="367" rx="20" fill="#f7f5eb"/>
+  <text class="label" x="500" y="32">03 / ONE LIGHT FROM THE UPPER LEFT</text>
+  <g transform="translate(170 159)">
+    <use xlink:href="#base"/><path fill="#ea9a89" d="M-70 3L-44-13-40-6-24-9-13 20 9 2 3 19 24-19 58 6 68 0 68 36 38 64 31 52 16 66 8 43-6 45 2 34-4 18-21 35-31 31-37 47-55 32Z"/>
+    <use xlink:href="#eyes"/><path fill="#af3354" opacity=".55" d="M25-7L53-15 67 21 55 42 46 13 40 17Z"/>
+    <use xlink:href="#locks"/><use xlink:href="#shine"/><path class="line" d="M-82-37L-77 15-75 34M-69-45L-62-22M-23-43L-33-25M17-44L12-25M57-39L75 1 77 32M82-28L85 4"/>
+    <text class="head" y="149">Too many edges</text><text y="176">The eye competes with the shadow.</text>
+  </g>
+  <g transform="translate(500 159)">
+    <use xlink:href="#base"/><use xlink:href="#eyes"/><use xlink:href="#locks"/>
+    <text class="head" y="149">All shadows removed</text><text y="176">The nose and fringe lose depth.</text>
+  </g>
+  <g transform="translate(830 159)">
+    <use xlink:href="#base"/><path fill="#ea9a89" d="M-65-16L-35-20-45-9-24-8-10-15-9 0 11-7 22-25Q42-10 56-14L59 14Q65 49 24 73Q62 59 71 33L72-37-60-42ZM6 27L13 39 4 41Z"/>
+    <use xlink:href="#eyes"/><use xlink:href="#locks"/><path fill="#408d9d" d="M63-35Q83-9 68 36L87 58Q76 27 91 0L82-42Z"/><use xlink:href="#shine"/>
+    <text class="head" y="149">Grouped shadows</text><text y="176">The cheek turns; the eyes stay clear.</text>
+  </g>
+</svg>

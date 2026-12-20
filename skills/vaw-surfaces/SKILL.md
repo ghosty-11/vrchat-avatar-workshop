@@ -7,6 +7,8 @@ description: "Use for VRChat texture recoloring, opacity, material resets, seams
 
 Start from the assigned renderer slot in the affected state, not the most likely filename. Compare Edit Mode, processed Play Mode and the target platform. Record shader, keywords, surface mode, queue, main texture, masks, tint and importer overrides. Inventory other consumers before changing a texture or material.
 
+For an intentional palette change, [compare neighboring colors](../vaw-anime-design/references/color-and-value.md). If a problem follows the light or camera rather than the painted pixels, use the [cel-shading test](../vaw-cel-shading/references/light-test.md). Don't redesign a material to fix a missing alpha channel.
+
 ## Recolor without losing transparency
 
 1. In GIMP, duplicate the source and keep the original visible as a comparison layer. Inspect alpha separately. It may store opacity, a cutout, gloss or a packed mask. Identify the shader's use before painting.

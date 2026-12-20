@@ -21,6 +21,8 @@ Workspace/
 
 **Upgrading:** Back up the installed workshop folders outside the discovery path. Compare them with your previous release before replacing any files. Preserve local changes and unrelated skills. Restart the client and confirm that it loads the intended copy. Try “Model a pleated sleeve” (`vaw-garments`), “Build a hairpin from a sketch” (`vaw-props`) and “Attach an existing hairpin prefab” (`vaw-outfits`).
 
+For art direction, try “Make this anime character and satchel feel like a set” (`vaw-anime-design`) and “The cel shadow crosses the eye when the head turns” (`vaw-cel-shading`). The first should propose a design study. The second should isolate light, occlusion and normals. Neither requires installing a new shader.
+
 Ask “Which guide would you use to diagnose a sleeve that clips only at half bend? Don't edit.” Expect a fit-versus-weights check, not an installer or upload. If the client fails to discover the skill, open [the mesh guide](../skills/vaw-mesh/SKILL.md) directly. Skills are instructions, not access controls.
 
 ## Before connecting an editor

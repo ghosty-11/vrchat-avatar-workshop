@@ -9,6 +9,8 @@ Use one card per target and revision. Record **pass**, **fail**, **not run** or 
 | Check | Before | After | Evidence or gap |
 | --- | --- | --- | --- |
 | Authored source and other consumers | | | |
+| Art direction: intended focal point, thumbnail, grayscale and removable item hidden | | | |
+| Cel shading: light sweep, camera orbit, head turn and partial expression tested separately | | | |
 | New mesh or retopology: source quads, evaluated triangles, Unity vertices and triangles | | | |
 | Matched wireframe and shaded views, tightest fit and bend, reason to keep or remove loops | | | |
 | Hair: nape, silhouette and highlight during head motion and a separate camera orbit | | | |

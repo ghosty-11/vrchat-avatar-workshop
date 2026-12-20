@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 448" role="img" aria-labelledby="title desc">
+  <title id="title">The disappearing gold pin</title>
+  <desc id="desc">The same folded gold pin against mint hair and a navy cap. In grayscale the edges almost disappear on the hair but remain distinct on the cap. A swatch strip lists six local colors with their shadow partners.</desc>
+  <defs>
+    <style>text{font:16px system-ui,sans-serif;fill:#231f38}.h{font:bold 23px system-ui,sans-serif}.label{font:bold 14px monospace;letter-spacing:1px;fill:#414f81}.hex{font:16px monospace}.c{text-anchor:middle}</style>
+    <path id="pin" d="M0 0H112V60L88 82H0ZM84 82V56H112V60H88V82ZM0 6L56 45 112 6V12L56 51 0 12Z" fill-rule="evenodd"/>
+  </defs>
+  <rect width="1000" height="448" rx="20" fill="#f7f5eb"/>
+  <text class="label" x="36" y="38">02 / COLOR AND VALUE</text>
+  <text class="h" x="36" y="76">Same gold. Different neighbors.</text>
+  <g transform="translate(36 98)"><rect width="221" height="131" rx="10" fill="#73d8cc"/><use xlink:href="#pin" x="54" y="25" fill="#ffbc57"/><text class="c" x="110" y="157">Gold on mint</text></g>
+  <g transform="translate(270 98)"><rect width="221" height="131" rx="10" fill="#c7c7c7"/><use xlink:href="#pin" x="54" y="25" fill="#c8c8c8"/><text class="c" x="110" y="157">Gray 200 on 199</text></g>
+  <g transform="translate(509 98)"><rect width="221" height="131" rx="10" fill="#343454"/><use xlink:href="#pin" x="54" y="25" fill="#ffbc57"/><text class="c" x="110" y="157">Gold on navy</text></g>
+  <g transform="translate(743 98)"><rect width="221" height="131" rx="10" fill="#373737"/><use xlink:href="#pin" x="54" y="25" fill="#c8c8c8"/><text class="c" x="110" y="157">Gray 200 on 55</text></g>
+  <text class="label" x="36" y="305">LOCAL COLOR / FIRST SHADOW</text>
+  <g class="c" transform="translate(36 321)">
+    <g><path fill="#343454" d="M0 0H138V72H0Z"/><path fill="#24233e" d="M0 65L138 28V72H0Z"/><text class="hex" x="69" y="98">#343454</text></g>
+    <g transform="translate(158 0)"><path fill="#6279ac" d="M0 0H138V72H0Z"/><path fill="#414f81" d="M0 65L138 28V72H0Z"/><text class="hex" x="69" y="98">#6279AC</text></g>
+    <g transform="translate(316 0)"><path fill="#73d8cc" d="M0 0H138V72H0Z"/><path fill="#408d9d" d="M0 65L138 28V72H0Z"/><text class="hex" x="69" y="98">#73D8CC</text></g>
+    <g transform="translate(474 0)"><path fill="#fff2cf" d="M0 0H138V72H0Z"/><path fill="#d5aeae" d="M0 65L138 28V72H0Z"/><text class="hex" x="69" y="98">#FFF2CF</text></g>
+    <g transform="translate(632 0)"><path fill="#fc594d" d="M0 0H138V72H0Z"/><path fill="#af3354" d="M0 65L138 28V72H0Z"/><text class="hex" x="69" y="98">#FC594D</text></g>
+    <g transform="translate(790 0)"><path fill="#ffbc57" d="M0 0H138V72H0Z"/><path fill="#b9543e" d="M0 65L138 28V72H0Z"/><text class="hex" x="69" y="98">#FFBC57</text></g>
+  </g>
+</svg>
