@@ -5,6 +5,8 @@ description: "Use for VRChat facial expressions, gesture suppression, eye look, 
 
 # Give each face signal a clear owner
 
+Run [preflight](../vaw-preflight/SKILL.md) before edits. Use the [review loop](../vaw-verify/SKILL.md#review-loop): replay from neutral through the expression and back after each fix. Watch the full face and inspect eyes and mouth up close. Don't approve an unseen state.
+
 Identify how this avatar works: descriptor mapping, animation clips, a tracking package or a combination. Inspect the built result, not only the vendor prefab. Do not assume support for tracking, eyes, a humanoid head or a particular shape-key naming convention. Skip unsupported features explicitly.
 
 ## Capture neutral

@@ -5,7 +5,7 @@ description: "Use before VRChat avatar work to confirm the project, descriptor, 
 
 # Identify the avatar before you edit
 
-Start read-only. Ask what the user wants changed and what must remain identical. If the task is inspection, stop after the inventory. No application, plug-in or assistant is mandatory for this procedure.
+Start read-only. Confirm the goal and what must remain identical. For inspection only, report the available evidence and gaps. Do not edit, build or promote. No application, plug-in or assistant is mandatory for an inventory.
 
 For original artwork, confirm the [style brief](../vaw-anime-design/SKILL.md) before modeling. For a repair, record the existing look as a protected behavior. A concept study does not require opening an avatar project.
 
@@ -24,6 +24,8 @@ Check what the asset license allows before editing, sharing screenshots or passi
 
 ## Define the trial
 
-Make a restorable checkpoint including Unity metadata and unsaved work the creator wants kept. Record its location privately. Capture one failing condition and a control case that works. Describe the minimum edit, rollback and how to recognize success. Get approval for the scope before acting.
+For authorized changes, carry the target and a good control into the [review loop](../vaw-verify/SKILL.md#review-loop). Require a fresh look at the whole output and the affected details after each fix. Leave unobserved checks open.
+
+Make a restorable checkpoint including Unity metadata and unsaved work the creator wants kept. Record its location privately. Capture the failure for a repair or the intended design for original work. Describe the minimum edit, rollback and how to recognize success. Get approval for the scope before acting.
 
 Return the confirmed target, dependencies, authorized files, protected behaviors, comparison cases and missing evidence. If the source is generated, find its authoring component before proposing a change. Leave account identity and publishing to the creator.

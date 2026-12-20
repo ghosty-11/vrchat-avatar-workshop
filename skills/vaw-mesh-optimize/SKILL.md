@@ -5,6 +5,8 @@ description: "Use when optimizing VRChat avatars for Desktop performance ranks (
 
 # Optimize Without Destroying Craft
 
+Run [preflight](../vaw-preflight/SKILL.md) before edits. For an audit, report candidates only. Use the [review loop](../vaw-verify/SKILL.md#review-loop): inspect the processed whole and worst close-up in motion after every change. Lower counts alone don't pass.
+
 Cut triangles, VRAM, material slots, and PhysBone cost **without** turning clean anime geometry into decimated triangle soup, breaking shape keys, or introducing lighting seams. Always start from a restorable backup and measure before and after with VRChat SDK's `AvatarPerformance.CalculatePerformanceStats` (and `lilAvatarUtils` when installed).
 
 For a new mesh, [start with the fewest useful quads](../vaw-mesh/SKILL.md#start-with-the-fewest-useful-quads) instead of building dense geometry for a later reducer. Check for redundant loops before final weights and shape keys. If the simpler layout fails the fit or motion test, keep the necessary loops.
@@ -46,7 +48,7 @@ Follow [references/ndmf-optimization-ladder.md](references/ndmf-optimization-lad
    - Add distal tip bones to **`Ignore Transforms`** to cut `Affected Transforms` without removing base sway.
    - Deduplicate clothing colliders against body colliders and assign **only reachable local colliders** to each chain—collision checks multiply as `sum(affected_transforms × assigned_colliders)`.
 5. **Cull Hidden Polygons & Simplify Last:**
-   - Turn shrink-to-hide body blendshapes into actual triangle deletions with **`AAO Remove Mesh By BlendShape`**, or remove permanently occluded regions with **`Remove Mesh By Mask`**, **`Remove Mesh By UV Tile`**, or **`Remove Mesh in Box`**.
+   - Before culling, prove the area stays hidden in every reachable toggle, slider and pose combination. If uncertain, keep it. Use **`AAO Remove Mesh By BlendShape`**, **`Remove Mesh By Mask`**, **`Remove Mesh By UV Tile`** or **`Remove Mesh in Box`** only for permanently hidden faces. Recheck the processed body with removable layers off.
    - Only after culling hidden geometry, apply **`lilNDMFMeshSimplifier`** (free) or **`Mantis LOD Editor NDMF`** to the largest non-facial renderers, verifying silhouette and motion in Play Mode.
 
 ## 3. Verification Before Sign-Off

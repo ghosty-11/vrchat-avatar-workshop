@@ -5,6 +5,8 @@ description: "Use for VRChat PhysBone motion, cloth drape, collider fitting and 
 
 # Diagnose what moves the surface
 
+Run [preflight](../vaw-preflight/SKILL.md) before edits. Use the [review loop](../vaw-verify/SKILL.md#review-loop): replay the full movement and inspect the first bad contact and recovery after each fix. Don't certify motion from a still.
+
 Inspect the avatar at its working scale. Record the chain root, simulated transforms, exclusions, endpoint, component version, limits, forces, radius curves, collision filters and actual collider references. Check the generated rig. Record whether another animator, constraint or bone also moves the same surface.
 
 ## Cloth that floats over the legs

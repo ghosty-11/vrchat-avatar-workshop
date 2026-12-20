@@ -5,6 +5,8 @@ description: "Design or critique an anime VRChat character, costume or prop: sha
 
 # Design an anime avatar that reads in motion
 
+For a concept, stay with the artwork. Run [preflight](../vaw-preflight/SKILL.md) before asset edits. Use the [review loop](../vaw-verify/SKILL.md#review-loop): reopen each revision at thumbnail and reading size, inspect joins and gestures up close, then check the whole composition again. Don't approve unseen artwork.
+
 Use this before detailed modeling, or when the pieces look good separately but don't belong together. Work from the creator's references. Preserve an existing design unless the creator wants a redesign. For a technical repair, use the relevant mesh, surface or animation skill directly.
 
 ![A courier with a folded letter pin, pointed rain cape and matching satchel](references/courier.svg)

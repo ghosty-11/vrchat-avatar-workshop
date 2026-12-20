@@ -5,6 +5,8 @@ description: "Audit and author animation-ready humanoid quad topology for Blende
 
 # Author Animation-Ready Humanoid Topology for Rigging
 
+Run [preflight](../vaw-preflight/SKILL.md) before edits. Use the [review loop](../vaw-verify/SKILL.md#review-loop): repeat full-body and joint close-ups in motion after each fix. Don't approve unseen bends.
+
 Use this skill before weight painting or rigging a humanoid avatar in Blender (standard anime, chibi, or stylized proportions) whenever you need clean, volume-preserving joint bends under VRChat IK, Full-Body Tracking (FBT), hand gestures, and facial blendshapes.
 
 Pair with [vaw-mesh](../vaw-mesh/SKILL.md) for Blender/Unity round-trip and FBX safety, and [vaw-performance](../vaw-performance/SKILL.md) when balancing deformation loops against triangle budgets (such as Desktop Medium `<= 70,000` triangles). Detailed per-joint loop diagrams, pole rules, segment minimums, and stress-test angles live in [references/joint-topology-patterns.md](references/joint-topology-patterns.md).

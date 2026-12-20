@@ -30,8 +30,11 @@ Skip this section for technical repairs. Use the [rain courier study](../example
 
 ## Proposed trial
 
-- Current evidence and suspected cause:
-- Observation that would disprove it:
-- First reversible change:
+- Scope: findings only, concept, asset edit or release review:
+- Current evidence and suspected cause, or design target for original work:
+- Observation that would disprove success:
+- Worst view or moment, intended viewing size and a nearby feature to keep unchanged:
+- Permitted review material and independent reviewer for major work:
+- First reversible change, if authorized:
 - Required test cases and acceptance criteria:
 - Approved by the creator for this scope:

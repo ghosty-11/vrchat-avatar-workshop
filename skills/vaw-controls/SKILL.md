@@ -5,6 +5,8 @@ description: "Use for VRChat menus, toggles, props, animation conflicts, reset p
 
 # Follow a control from input to visible state
 
+Run [preflight](../vaw-preflight/SKILL.md) before edits. Use the [review loop](../vaw-verify/SKILL.md#review-loop): watch the whole avatar and the affected item through interruption and reset after every fix. A parameter trace alone cannot pass the visual check.
+
 Work on one confirmed avatar and a reversible copy. Draw the complete path:
 
 ```text

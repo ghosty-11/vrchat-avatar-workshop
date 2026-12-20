@@ -7,7 +7,9 @@ description: "Build stylized anime and chibi hair in Blender 5.x for Unity/VRCha
 
 Use this procedure when building or overhauling stylized anime/chibi hair so it reads like a cohesive 2D illustration from `0°`, `45°`, `90°`, and `180°` instead of clumped tubes, heavy clinging slabs, or spaghetti ribbons.
 
-Pair with [vaw-chibi-character](../vaw-chibi-character/SKILL.md) when building full stylized avatars from scratch, and [vaw-mesh](../vaw-mesh/SKILL.md), [vaw-surfaces](../vaw-surfaces/SKILL.md), [vaw-dynamics](../vaw-dynamics/SKILL.md), and [vaw-verify](../vaw-verify/SKILL.md) for FBX export, shader tuning, PhysBone testing, and final validation.
+Run [preflight](../vaw-preflight/SKILL.md) before edits. Use the [review loop](../vaw-verify/SKILL.md#review-loop): reopen the whole hairstyle, roots and moving tips after each fix. Don't approve unseen results.
+
+See [chibi creation](../vaw-chibi-character/SKILL.md), [mesh export](../vaw-mesh/SKILL.md), [surfaces](../vaw-surfaces/SKILL.md) and [dynamics](../vaw-dynamics/SKILL.md).
 
 ## 1. Plan the silhouette
 

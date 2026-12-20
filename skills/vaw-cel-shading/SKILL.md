@@ -5,6 +5,8 @@ description: "Author or critique anime cel shading on VRChat avatars: face shado
 
 # Design the light and line work
 
+Run [preflight](../vaw-preflight/SKILL.md) before asset edits. Use the [review loop](../vaw-verify/SKILL.md#review-loop): after each fix, open the full view and the worst shadow close-up under matched light. Don't approve a render you haven't seen.
+
 Cel shading groups the light into a few deliberate shapes. The goal is a clear expression and readable materials as the wearer moves. A hard threshold on every polygon isn't enough. Start with the approved [design and palette](../vaw-anime-design/SKILL.md). Use a duplicate material and keep a way back to the original.
 
 ![Three drawings of the same head compare noisy shadow edges, a flat face and grouped cheek and fringe shadows](references/shadow-study.svg)

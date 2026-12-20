@@ -1,6 +1,14 @@
 # Review a change
 
-Use the [test card](../templates/test-card.md) to record results. Try to make the change fail. A pass should describe the behavior observed, not the name of the tool that ran.
+Follow the [review loop](../skills/vaw-verify/SKILL.md#review-loop) and record results on the [test card](../templates/test-card.md). For an audit, inspect the available evidence and stop at findings. Don't install the optional tools or change the project.
+
+## How to inspect a correction
+
+Suppose a boot fits in front view but a strip of calf appears through the side in a crouch. Keep that angle, the matching standing view and the other boot as a control. On the corrected copy, check the cuff and both neighboring seams, replay the crouch and return, then look at the whole figure. Confirm that the feet still meet the ground and the pose still reads at normal size. Repeat the decisive view on the imported mesh.
+
+For an illustration, inspect the actual page at reading size and enlarge contact points. Trace the limb through the cuff, count the fingers around a handle and compare the bag with its detail panel. Check both page themes if supported. Preserve an intentional low-contrast example in a palette study. Don't redesign a control to make it stand out.
+
+A report that says “no errors” cannot establish either result. If you can't open the required view, record the missing evidence instead of approving it.
 
 ## Optional Unity report
 
@@ -52,6 +60,8 @@ Edit `IncludedRoots` at the top of the file if you want to restrict it to a sing
 - **Motion reviewer:** reproduce the worst pose from a fresh start. Record the transition into it and the return. Test both a relevant feature and one that should stay unchanged.
 - **Platform reviewer:** check processed controls, package versions, SDK findings and target-device appearance. Mark absent hardware and untested network cases explicitly.
 
-These roles are independent review prompts, not bundled services. You can perform them yourself. Reopen the saved source and repeat the decisive test. If evidence differs, the creator decides whether to revise or roll back.
+These roles are prompts, not bundled services. For ordinary work, you can perform the checks yourself. For major art and releases, ask a second person or a fresh agent to inspect the permitted deliverable without seeing your conclusions or edit history. Request a verdict per piece, a precise location for each defect and a minimal correction. Verify findings in the actual views. Recheck changed pieces independently after a fix. Self-review doesn't replace a required second opinion.
+
+If evidence conflicts, keep the last good copy and show the creator the difference. Don't distribute private assets or publish a result to obtain a review.
 
 References: [Unity Editor menu commands](https://docs.unity3d.com/2022.3/Documentation/ScriptReference/MenuItem.html), [expression menus](https://creators.vrchat.com/avatars/expression-menu-and-controls/) and [performance ranks](https://creators.vrchat.com/avatars/avatar-performance-ranking-system/).

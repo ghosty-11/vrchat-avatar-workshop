@@ -60,7 +60,7 @@ VRChat's Mipmap Streaming automatically downgrades textures when a viewer's GPU 
 
 ## 5. Non-Destructive Polygon Culling & Simplification
 
-Order from highest visual fidelity to highest tradeoff:
+Before removing faces, list every state that can expose them, including partial dissolves, removable layers, body sliders and movement. A hidden default isn't proof. If you can't establish permanent coverage, keep the faces. For an authorized trial, compare the processed avatar with removable items off before accepting any savings.
 
 1. **`AAO Remove Mesh By BlendShape`:** Select permanently active shrink-to-hide body blendshapes (e.g., hidden torso/arm/leg skin under non-toggled clothing). Shrink blendshapes normally still cost 100% of their triangles; this component actually deletes those hidden polygons at build time.
 2. **`AAO Remove Mesh By Mask` / `Remove Mesh By UV Tile` / `Remove Mesh in Box`:** Delete permanently unused sub-parts (e.g., unused hair ribbons or occluded cloth strips) without editing the source FBX. Unused material slots automatically disappear when all their polygons are culled.

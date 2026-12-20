@@ -13,7 +13,7 @@ Reference companion to [vaw-native-face-tracking](../SKILL.md). Pair with [vaw-f
 | Oral cavity and tongue topology | Watertight vault (single boundary at lip rim); `0` static floor pads; `0` tongue-to-vault or tongue-to-lip intersections | Connected-component audit plus full extension, curl, and direction ramp sweep |
 | Chin falloff (`MouthFrown`, `LipPucker`) | Broad `C1` radial falloff; `0 px` unwanted studio cel chin blotch | Target cel-shader studio view (`lilToon`) plus oblique raking-light clay render |
 | Closed-eye and overhead-light cel shading (Unity) | `0 px` horizontal eyelid streak against shadow-off control; `0` mouth-halo `(0, 1, 0)` fallback normals or neck band under angled overhead light | Unity studio diff of `blink` and `>.<` (shadows on vs. off) plus rest-pose angled overhead, side, rim, and dusk light checks |
-| Native Face Tracking and FX budget | `1` unified `102`-slot Native Face Tracking set on `VRCAvatarDescriptor`; `Write Defaults OFF`; synced expression parameters typically `<= 32 / 256` bits | Descriptor inspection, FX state audit, and `VRCExpressionParameters` bit count |
+| Native Face Tracking and FX budget | One unified `102`-slot set for a new native setup. Preserve the existing controller convention during repairs. | Inspect the descriptor, FX state ownership, resets and parameter cost in the installed SDK. |
 
 ## Practical authoring checklists
 
@@ -37,9 +37,9 @@ Reference companion to [vaw-native-face-tracking](../SKILL.md). Pair with [vaw-f
 ### 3. Unity SDK 3.10+ Native Face Tracking (`102` slots) and FX coexistence
 
 1. **Apply the FBX blendshape normal contract:** On the face FBX **Model** tab, verify **Import BlendShapes** is checked, set **Blend Shape Normals** to **Calculate**, and then check **Legacy Blend Shape Normals** per [FBX replacement and recovery](../../vaw-mesh/references/fbx-reimport.md). Confirm zero missing-smoothing-group warnings in the Console.
-2. **Configure one unified `102`-slot Native Face Tracking set:** On **`VRCAvatarDescriptor` → Face Tracking**, turn on **Enable** and **Use All Tracking Keys**, add the face `SkinnedMeshRenderer` to **Face Tracking Meshes**, and populate **Blendshapes Sets** / **Auto-Fill Blendshapes** across the full `102`-slot Unified Expressions enumeration. Remove legacy third-party tracking templates or duplicate OSC parameter packs that fight over the same blendshapes.
+2. **For a new native setup**, enable **Face Tracking** and **Use All Tracking Keys** on the descriptor. Add the face `SkinnedMeshRenderer` to **Face Tracking Meshes** and populate the `102` Unified Expressions slots using **Blendshapes Sets** and **Auto-Fill Blendshapes**. On existing avatars, trace competing writers first. Replacing a tracking package or retiring its parameters requires a separate approved migration and fallback test.
 3. **Audit FX state hygiene and synced bit budget:**
-   - Verify `Write Defaults OFF` on every state across all FX layers so inactive layers never snap tracked weights back to zero.
+   - For a new controller, use consistent `Write Defaults OFF` states with explicitly keyed resets. For a repair, retain the project's working convention and test entry, interruption and exit.
    - Keep synced expression parameters compact (typically `<= 32 / 256` bits) so face controls leave headroom for outfit toggles, props, and world interactions.
 4. **Separate manual gestures and wire tracking-loss fallback:**
    - Gate manual hand-gesture facial layers behind a tracking-active suppression check while allowing finger animations to run unchanged.
@@ -62,7 +62,7 @@ Reference companion to [vaw-native-face-tracking](../SKILL.md). Pair with [vaw-f
 | Horizontal crease or ghost open-eye ring on closed eyes in Unity (clean in Blender) | Unity FBX importer left **Blend Shape Normals** on **Import**, freezing rest `Basis` normals | Export explicit smoothing groups (`mesh_smooth_type='SMOOTH_GROUP'` on Blender 5.x; `'FACE'` on 4.x) from Blender; in Unity set **Blend Shape Normals = Calculate** before checking **Legacy Blend Shape Normals** |
 | Bright halo ring around small mouth or horizontal neck band under overhead Unity light | `Legacy Blend Shape Normals` snapped sub-millimeter lip triangles to `(0, 1, 0)` fallback normals and recomputed an open head-neck rim separately from a blendshape-free body | Weld head and body into one continuous mesh with two material slots (`Face` + `Body`; on an existing split-mesh prefab, update renderer/material/descriptor/FX bindings accordingly), apply export-only local scale compensation (`64×` mesh / `1/64` object scale with `bake_space_transform=False`, verifying physical-scale `BakeMesh` extents in BVH tests) if tiny lip triangles trigger `(0, 1, 0)` fallback normals, and tune cel-shader face shadow border/blur under angled overhead light |
 | Tongue floats high in mid-mouth during speech or sticks straight out unnaturally | Tongue blade rests too close to the upper palate and translates horizontally instead of dropping with the jaw | Lower resting tongue onto the lower oral floor, lower blade during `JawOpen`/`aa`, and curve `TongueOut`/blep trajectories gently downward over the lower lip |
-| Stuck expression or dead blink and visemes after face tracking disconnects | Mixed `Write Defaults`, competing third-party tracking writers, or missing fallback transition | Consolidate to one `102`-slot Native Face Tracking preset, enforce `Write Defaults OFF` across FX, and test tracking-loss recovery in `PlayableGraph` |
+| Stuck expression or dead blink and visemes after face tracking disconnects | Competing writers, missing exit keys or missing fallback transition | Trace the affected channels. Repair the owning state or transition on a copy, then test loss and recovery in `PlayableGraph`. Don't convert the entire controller to fix one state. |
 
 ## Official VRChat references
 

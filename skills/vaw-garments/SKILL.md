@@ -5,6 +5,8 @@ description: "Use to model VRChat clothes in Blender: cut panels, shape skirts a
 
 # Build clothing that moves with the wearer
 
+Run [preflight](../vaw-preflight/SKILL.md) before edits. Use the [review loop](../vaw-verify/SKILL.md#review-loop): reopen the silhouette and check cuffs, hems and adjacent layers through the worst bend after each fix. Don't approve unseen poses.
+
 Start with a working copy of the intended body, its rest pose and the combinations the wearer can actually select. For an existing compatible outfit, use [outfit assembly](../vaw-outfits/SKILL.md). For drape that fails only with simulation, use [dynamics](../vaw-dynamics/SKILL.md). Don't remove skin to pass a fit test.
 
 For an original costume, choose a [shape and color hierarchy](../vaw-anime-design/SKILL.md) before cutting panels. Decide which fold should change the outline and which should appear only as a [cel shadow](../vaw-cel-shading/SKILL.md). Compare the costume with removable layers hidden.

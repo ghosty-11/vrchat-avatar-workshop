@@ -7,7 +7,9 @@ description: "Convert raw high-poly 3D sculpts, photogrammetry scans, or AI-gene
 
 Use this skill when turning a raw sculpted, scanned, or AI-generated 3D mesh (`.glb`, `.obj`, `.fbx`, `.blend`) into a clean, animatable VRChat SDK3 avatar in **Blender** and **Unity 2022.3 (`lilToon`)**. Raw exports look appealing from one viewport angle but ship with triangulated soup, fused joints, sealed garments, and baked shadows that fail under rigging and anime cel shaders.
 
-Choose [vaw-chibi-character](../vaw-chibi-character/SKILL.md) when sculpting from scratch with no source mesh, or [vaw-mesh](../vaw-mesh/SKILL.md) for quick fixes on an already-rigged VRChat base. Pair with [vaw-humanoid-topology](../vaw-humanoid-topology/SKILL.md), [vaw-mesh-optimize](../vaw-mesh-optimize/SKILL.md), [vaw-anime-hair](../vaw-anime-hair/SKILL.md), [vaw-native-face-tracking](../vaw-native-face-tracking/SKILL.md), [vaw-face](../vaw-face/SKILL.md), [vaw-surfaces](../vaw-surfaces/SKILL.md), and [vaw-verify](../vaw-verify/SKILL.md). Full pass matrices, AI-mesh trap fixes, and Unity handoff rules live in [references/hybrid-retopo-passes.md](references/hybrid-retopo-passes.md).
+Run [preflight](../vaw-preflight/SKILL.md) before edits. Use the [review loop](../vaw-verify/SKILL.md#review-loop): reopen each milestone, inspect the whole character and the weakest patch after every fix. Don't approve unseen output.
+
+Use [chibi creation](../vaw-chibi-character/SKILL.md) without a donor or [mesh repair](../vaw-mesh/SKILL.md) for local fixes. See the [pass matrix and handoff](references/hybrid-retopo-passes.md), [face controls](../vaw-face/SKILL.md) and [surfaces](../vaw-surfaces/SKILL.md).
 
 ## Stage 0 — Split, Inspect & Write a Forensic Blueprint (Never Retopo Blind)
 

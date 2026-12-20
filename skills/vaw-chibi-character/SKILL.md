@@ -7,7 +7,7 @@ description: "Create original stylized anime chibi 3D avatars from scratch in Bl
 
 Use this skill when sculpting, rigging, texturing, and importing an **original stylized anime chibi (~2.0–2.4 head ratio)** character for VRChat from 2D reference sheets in **Blender 5.x**, **GIMP 3.x / Pillow**, and **Unity 2022.3 + `lilToon 2.4.1` + VRChat SDK3**.
 
-Pair with [vaw-anime-hair](../vaw-anime-hair/SKILL.md) for cohesive hair silhouette and normal-transfer craft, [vaw-sculpt-to-avatar](../vaw-sculpt-to-avatar/SKILL.md) when starting from an existing high-poly sculpt or AI mesh instead of modeling from scratch, [vaw-native-face-tracking](../vaw-native-face-tracking/SKILL.md) for SDK 3.10+ facial anatomy and 102-slot tracking, and [vaw-preflight](../vaw-preflight/SKILL.md), [vaw-mesh](../vaw-mesh/SKILL.md), [vaw-surfaces](../vaw-surfaces/SKILL.md), [vaw-dynamics](../vaw-dynamics/SKILL.md), and [vaw-verify](../vaw-verify/SKILL.md) for Unity rig safety and validation. Detailed rig and shader targets live in [references/blender-unity-checklist.md](references/blender-unity-checklist.md).
+Run [preflight](../vaw-preflight/SKILL.md) before asset edits. If you have a donor sculpt, use [sculpt conversion](../vaw-sculpt-to-avatar/SKILL.md). For individual passes see [hair](../vaw-anime-hair/SKILL.md), [native face tracking](../vaw-native-face-tracking/SKILL.md), [mesh export](../vaw-mesh/SKILL.md), [surfaces](../vaw-surfaces/SKILL.md) and [dynamics](../vaw-dynamics/SKILL.md). See the [Blender and Unity checklist](references/blender-unity-checklist.md) for rig and shader targets.
 
 ## 1. Visual-First Iteration Loop (Never Ship Blind Geometry)
 
@@ -16,7 +16,7 @@ Start with the [anime design brief](../vaw-anime-design/SKILL.md). Treat the pro
 1. **Inspect every 2D reference image first** (front, side, back, and full-body turnaround sheets): log exact proportions, palette hex colors, asymmetry (such as heterochromatic eyes, single-side hairpins, or thigh garters), and silhouette anchors.
 2. **Work in an isolated workspace** (`<workspace>/<CharacterName>/` and Unity `Assets/Avatars/<CharacterName>/`). Never mutate existing user avatars or leave the main Unity scene dirty.
 3. **Render a 6-view studio turntable (`85 mm` telephoto, light neutral backdrop) + side-by-side reference comparison sheet** after every milestone (`front`, `left`, `right`, `back`, `three_quarter`, `face_closeup`, plus `back_detail` cutaway and pose checks for arms-raised, `90°` seated, and `50%` blink).
-4. **Open and inspect every rendered PNG**, critique ruthlessly against the references, and run at least **2 full visual refinement passes** before Unity export.
+4. **Open every rendered image.** Use the [review loop](../vaw-verify/SKILL.md#review-loop): inspect the whole character, then the worst details and motion. Make corrections only for observed defects. Repeat both views after each correction and on the imported result. Don't approve an unseen export.
 
 ## 2. Stylized Chibi Craft Standards (Blender 5.x)
 

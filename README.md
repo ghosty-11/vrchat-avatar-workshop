@@ -39,6 +39,12 @@ The [configuration example](examples/mcp.json) includes pinned launch commands, 
 
 **Optional: [Codex for texture generation](docs/setup.md#codex-for-texture-generation).** Use built-in image generation to draft fabric patterns, decals or surface tiles. Try the same woven swatch on an avatar jacket and a world’s sofa. Finish seams and masks in GIMP, then check the fit in Blender and Unity. No extra MCP server is needed.
 
+## Finish with a visual review
+
+Every specialist uses the [same review loop](skills/vaw-verify/SKILL.md#review-loop). Open the result at its intended size, then inspect vulnerable joins or replay the movement. After a correction, look at the whole result again. A clean inspector report cannot show that the fingers hold the handle or the boots fit.
+
+Record [what you actually saw](templates/test-card.md) on the saved output. For major art and releases, get an independent review. Without the required views, leave approval open. These are instructions for a creator or agent, not an automatic image checker.
+
 ## Practice before you rig
 
 Try the [mesh lab](examples/mesh-lab.md) with three scratch shapes. Compare two hair locks with the same triangle count, decide whether to add sides or reshape a bottle lip, and find a blink that clips despite passing at both endpoints. No avatar or plug-in required.

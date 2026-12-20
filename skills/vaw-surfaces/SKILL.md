@@ -5,6 +5,8 @@ description: "Use for VRChat texture painting, recoloring, opacity, material res
 
 # Find the layer that changes the pixels
 
+Run [preflight](../vaw-preflight/SKILL.md) before asset edits. Use the [review loop](../vaw-verify/SKILL.md#review-loop): reopen exported pixels, inspect the seam and the whole rendered surface at distance after every fix. Don't approve unseen results.
+
 Start from the assigned renderer slot in the affected state, not the most likely filename. Compare Edit Mode, processed Play Mode and the target platform. Record shader, keywords, surface mode, queue, main texture, masks, tint and importer overrides. Inventory other consumers before changing a texture or material.
 
 For an intentional palette change, [compare neighboring colors](../vaw-anime-design/references/color-and-value.md). If a problem follows the light or camera rather than the painted pixels, use the [cel-shading test](../vaw-cel-shading/references/light-test.md). Don't redesign a material to fix a missing alpha channel.

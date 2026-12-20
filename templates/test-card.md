@@ -5,6 +5,23 @@ Use one card per target and revision. Record **pass**, **fail**, **not run** or 
 - Target alias, source revision, platform and processing stack:
 - Expected change and protected behaviors:
 - Starting state, stored values, camera, scale and lighting:
+- Scope, worst case, control and recovery copy:
+
+## Visual evidence
+
+Use the [review loop](../skills/vaw-verify/SKILL.md#review-loop). Keep a private location or timestamp for each view. Name the visible feature that works and the most important defect, or explain why no correction is needed. A score or a screenshot path alone isn't an observation.
+
+| Check | Revision and evidence | What you saw | Result and action |
+| --- | --- | --- | --- |
+| Full view at intended size and thumbnail or full figure | | | |
+| Detail or motion: weakest join, neighbors, difficult angle and control | | | |
+| After each fix: failed view, control, full result and technical retest | | | |
+| Reopened output: saved file, import, generated result or package | | | |
+| Independent review for major art and releases: verdict per piece and recheck | | | |
+
+For each defect, record the attempted fix, rejected alternatives and reason to keep or discard the result. After two failed corrections, stop and retain the last good revision. If you lack required evidence, mark the check **not run** and leave approval open.
+
+## Applicable technical and behavior checks
 
 | Check | Before | After | Evidence or gap |
 | --- | --- | --- | --- |

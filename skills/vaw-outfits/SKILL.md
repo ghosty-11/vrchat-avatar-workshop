@@ -5,6 +5,8 @@ description: "Use for fitting a compatible VRChat outfit or attaching a rigid pr
 
 # Attach without taking over the rig
 
+Run [preflight](../vaw-preflight/SKILL.md) before edits. Use the [review loop](../vaw-verify/SKILL.md#review-loop): after each fix, inspect the processed outfit, attachment and uncovered body through movement. Don't approve an unseen toggle state.
+
 Start from a confirmed descriptor and a restorable duplicate. Keep the vendor source unchanged. Read the item's own setup instructions and inspect its existing components before adding any.
 
 If the item does not exist yet, start with [garment construction](../vaw-garments/SKILL.md) or [modeling props and their mounts](../vaw-props/SKILL.md). Return here to attach the finished item.

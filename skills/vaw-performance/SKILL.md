@@ -5,6 +5,8 @@ description: "Use to measure VRChat avatar cost, propose low-risk optimizations 
 
 # Measure before trading away detail
 
+Use [preflight](../vaw-preflight/SKILL.md) to scope the audit. For authorized trials, use the [review loop](../vaw-verify/SKILL.md#review-loop): compare the full avatar and vulnerable details in matching motion after each change. Mark unavailable views untested.
+
 Choose the creator's target platform, priority and acceptable visual loss. If they only asked for an audit, deliver candidates, not edits. Use the installed SDK's [performance report](https://creators.vrchat.com/avatars/avatar-performance-ranking-system/) for platform constraints. Rank does not measure frame time.
 
 ## Build a baseline

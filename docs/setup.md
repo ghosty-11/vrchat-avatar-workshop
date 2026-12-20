@@ -25,6 +25,8 @@ For art direction, try “Make this anime character and satchel feel like a set�
 
 Ask “Which guide would you use to diagnose a sleeve that clips only at half bend? Don't edit.” Expect a fit-versus-weights check, not an installer or upload. If the client fails to discover the skill, open [the mesh guide](../skills/vaw-mesh/SKILL.md) directly. Skills are instructions, not access controls.
 
+**Check the review path.** Open [verification](../skills/vaw-verify/SKILL.md#review-loop) from a specialist. Test a read-only request and a visual task with no image. Expect findings without edits for the first and an outstanding visual check for the second. If you copied only part of the kit, read missing guides from the extracted copy. Don't skip a required check because a link or tool is unavailable.
+
 ## Before connecting an editor
 
 1. Back up the project and any client configuration you intend to change. Check the publishers and package versions. The commands below fetch and run third-party software. Review the upstream source and your organization's policies first.

@@ -10,11 +10,11 @@ For a concept-only request, work from the supplied references. Don't open a live
 
 ## Run one job
 
-1. **Identify.** Read [preflight](skills/vaw-preflight/SKILL.md) and fill a private [brief](templates/brief.md). If a target is ambiguous, ask which descriptor to use. If a capability is unavailable, give the human the corresponding inspection step. Never invent observations.
-2. **Trace.** Pick the smallest applicable skill. Name the source owner and any downstream processors. Distinguish the user's report from your diagnosis. Name one observation that would change your diagnosis.
-3. **Propose.** State the smallest reversible change, affected files, what must stay identical, one test that should fail now and how to roll back. Ask before widening scope, deleting content, changing a shared source, changing packages or entering Play Mode with unsaved work.
-4. **Try.** Use a disposable copy. Keep one writer for each file and only one live editor operator. Check the target after a reload. Stop if a command's result is uncertain; inspect first rather than running it twice.
-5. **Verify.** Run [verification](skills/vaw-verify/SKILL.md) and complete the [test card](templates/test-card.md). Only promote the approved changes from the authored copy. Do not promote generated objects. Recheck after saving and processing. The creator handles publication separately.
+1. **Scope.** Fill the relevant parts of a private [brief](templates/brief.md). For an audit, inspect the available evidence and stop at findings. For artwork, use the reference and intended viewing size. Before asset edits, run [preflight](skills/vaw-preflight/SKILL.md).
+2. **Trace.** Choose the smallest applicable skill. Name the authored source, downstream processors and protected features. Keep the failing view or design target and a good control.
+3. **Try.** Make the smallest approved change on a disposable copy. Keep one writer per file and one live editor operator. Ask before widening scope, deleting content, changing shared assets or packages, or entering Play Mode with unsaved work. If an action's outcome is uncertain, inspect before retrying.
+4. **Inspect and refine.** Follow the [review loop](skills/vaw-verify/SKILL.md#review-loop) even when a specialist opened directly. Run technical checks, then open the whole result and inspect the weakest detail or motion. After each fix, repeat the failing case, adjacent checks, control and full view. Stop after two unsuccessful corrections to the same defect. Don't change a passing design to fill a quota.
+5. **Deliver.** Reopen the exact saved, processed or packaged result. Require independent visual review for major artwork and releases. Fill the [test card](templates/test-card.md). Missing required evidence blocks sign-off. Promote only approved authored changes, never generated objects. Publication stays separate.
 
 ## Select by the evidence you need
 
@@ -47,7 +47,7 @@ For every new mesh or authorized rebuild, check density before final rigging and
 
 Split **inspection** by ownership, not by avatar body part. A mesh reviewer can inspect a duplicate while an animation reviewer reads bindings. Neither writes the live project. Assign one integrator to reconcile their findings. For every handoff include the permitted inputs, forbidden actions, test conditions, comparison artifact and stop condition. Do not pass an entire project when a redacted table suffices.
 
-A reviewer should be able to repeat the worst case without knowing how the author fixed it. If working alone, make the [review pass](docs/review.md) from the test card, not from memory. Don't report a second reviewer if none ran.
+Give reviewers the brief and permitted output without your verdict or fix history. Check their observations yourself. If working alone, use the [review guide](docs/review.md) and test card, not memory. Never label self-review independent. If the required second review is unavailable, leave that decision open.
 
 ## Return to the creator
 

@@ -5,6 +5,8 @@ description: "Use when authoring VRChat facial shape keys, concentric eye socket
 
 # Author clean facial anatomy for Native Face Tracking
 
+Run [preflight](../vaw-preflight/SKILL.md) before edits. Use the [review loop](../vaw-verify/SKILL.md#review-loop): replay the whole face and check mid-blinks, lip edges and reset after every fix. Don't approve unseen expressions.
+
 Build facial geometry, shape keys, and Unity animator wiring so eye tracking, face tracking, visemes, and manual expressions coexist without mesh clipping, frozen blendshape normals, or cel-shader shadow blotches.
 
 Use [references/facial-anatomy-and-native-ft.md](references/facial-anatomy-and-native-ft.md) for quantitative tolerances, authoring checklists, and failure-mode fixes. For gesture-only priority triage without authoring geometry or tracking slots, use [vaw-face](../vaw-face/SKILL.md).
@@ -42,7 +44,7 @@ Map the [travel of the lids and mouth corners](../vaw-humanoid-topology/referenc
 1. **Wire one unified Native Face Tracking configuration:**
    - Configure VRChat SDK 3.10+ Native Face Tracking on **`VRCAvatarDescriptor` → Face Tracking** (**Enable**, **Use All Tracking Keys**, add the face `SkinnedMeshRenderer` to **Face Tracking Meshes**, and populate **Blendshapes Sets** / **Auto-Fill Blendshapes** with the `102` Unified Expressions keys) instead of stacking conflicting third-party parameter packs.
 2. **Keep FX states lean, deterministic, and recoverable:**
-   - Enforce `Write Defaults OFF` across every FX state and keep synced expression parameters lean (typically `<= 32 / 256` bits).
+   - For a new controller, use a consistent `Write Defaults OFF` design and explicitly key owned resets. On an existing controller, preserve its working convention. Changing conventions or replacing a tracking package requires a separate approved migration. Check synced parameter cost against the installed SDK.
    - Separate tracking-active suppression from manual hand expressions (keeping finger poses active) and wire an explicit tracking-loss fallback so automatic blink and visemes return cleanly when tracking drops.
 3. **Preserve blendshape normals across FBX reimport:**
    - Export explicit smoothing groups from Blender (`mesh_smooth_type='SMOOTH_GROUP'` on Blender 5.x; `'FACE'` fallback on Blender 4.x).

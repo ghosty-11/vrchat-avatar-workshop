@@ -5,6 +5,8 @@ description: "Use to model VRChat props and accessories in Blender: bottles, han
 
 # Build a prop around its contact points
 
+Run [preflight](../vaw-preflight/SKILL.md) before edits. Use the [review loop](../vaw-verify/SKILL.md#review-loop): after every fix, inspect the full pose and follow the limb into the grip or mount at close range. Don't approve unseen contacts.
+
 For an existing item, use [attachment](../vaw-outfits/SKILL.md) or [controls](../vaw-controls/SKILL.md). For original geometry, use a private copy of the actual hand, hair or garment as a scale reference. Keep the reference out of the prop export.
 
 For an original design, echo one [shape or accent from the wearer](../vaw-anime-design/SKILL.md) in a functional part such as a clasp. Compare the [material highlights](../vaw-cel-shading/SKILL.md) with the costume. Check the prop in the hand and next to the face, not only on a turntable.

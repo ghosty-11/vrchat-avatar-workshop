@@ -5,7 +5,9 @@ description: "Use to create or retopologize VRChat meshes in Blender, budget acc
 
 # Build and edit meshes for Blender and Unity
 
-Create original parts in a separate working file. For existing meshes, work only on a licensed duplicate and [establish a control](#establish-a-control-for-existing-meshes) before editing. Prefer the actual authoring file and its export recipe. If the effective Unity mesh is the product of a merge, find the contributing sources first. Do not overwrite an FBX with a processed mesh.
+Run [preflight](../vaw-preflight/SKILL.md) before edits. Use the [review loop](../vaw-verify/SKILL.md#review-loop): reopen the whole mesh, the worst join and the control after every fix. Don't approve unseen exports.
+
+Work in a separate file. For existing meshes, use a licensed duplicate and [establish a control](#establish-a-control-for-existing-meshes). Trace merged meshes to their sources. Keep the export recipe. Do not replace an FBX with a processed mesh.
 
 **Before exporting over an existing Unity asset**, follow the [FBX replacement and recovery checklist](references/fbx-reimport.md). Confirm the renderer actually uses that asset. Preserve the existing prefab, the FBX path and its `.meta` file. A successful import at a different path does not prove that the original references survive. Stop on unplanned hierarchy changes or missing overrides.
 
