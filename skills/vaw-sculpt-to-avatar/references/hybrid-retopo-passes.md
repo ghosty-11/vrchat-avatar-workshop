@@ -10,7 +10,7 @@ Run every pass on a disposable working copy branched from the previous locked mi
 | --- | --- | --- | --- | --- |
 | **0. Forensic Blueprint** | Raw `.glb`/`.obj`/`.fbx` exports, 2D concept art | Read-only split copies + orthographic renders + defect ledger | Cleanly split donor parts (`0` cross-mesh corruption); best donor parts selected; measurements and defects logged | Freeze untouched raw exports (read-only + SHA-256) |
 | **1A. Separation & Retopo** | Selected donor parts + blueprint | New quad topology for welded `Head+Body` (two material slots `Face` + `Body`, including open lip rim, watertight oral vault, teeth, and base tongue shell), `Hair`, `Outfit`, `Ears`/`Tail`, `Accessories` | `>= 92%` quads; `0` non-manifold edges; open hollow hems; watertight oral vault; welded neck loop (`0.00°` continuity under `Legacy Blend Shape Normals`); joint loops per [vaw-humanoid-topology](../../vaw-humanoid-topology/SKILL.md) | Lock high-craft **beauty master** (`.blend` + SHA-256) |
-| **1B. Structured Reduction** | Frozen beauty master | Non-critical loop dissolves outside protected face/joint/seam masks | `<= 70,000` tris (Desktop `Good`/`Medium`); BVH median `<= 0.15 mm`, P95 `<= 0.60 mm`; front IoU `>= 99.5%` | Freeze reduced geometry; retain beauty master for BVH diffs |
+| **1B. Structured Reduction** | Frozen beauty master | Non-critical loop dissolves outside protected face/joint/seam masks | `<= 70,000` tris (Desktop `Good`/`Medium`); BVH median `<= 0.15 mm`, P95 `<= 0.60 mm` (`<= 0.35–0.50 mm` hard cap on critical silhouette and contact zones); front IoU `>= 99.5%` | Freeze reduced geometry; retain beauty master for BVH diffs |
 | **2. Semantic UVs & Delit Bake** | Reduced retopo + frozen donor sculpt | UV layouts, bake cages, delit albedo + tactile normal maps | `<= 8` atlases, `>= 8 px` dilation, `0` UV overlaps; baked shadows/specular stripped; clean toon lighting test | Lock baked texture pack (SHA-256) + UV layout hashes |
 | **3A. Eyes & Sockets** | Stage 2 milestone | Eye sockets, lids, lashes, rigid iris/sclera islands only | Smooth blink closure (`0` iris movement/squash); clean cel shadow sweep across lid margin | Lock body/hair/outfit/UV hashes (`0` drift outside eye mask) |
 | **3B. Ears** | Locked 3A milestone | Ear shells and ear-root transition rings only | Matched L/R symmetry; `0` root gaps; clean longitudinal rings for PhysBone sway | Lock 3A eyes + untouched meshes (`0` vertex delta) |
@@ -24,6 +24,14 @@ Run every pass on a disposable working copy branched from the previous locked mi
 1. **Snapshot before editing:** Copy the previous milestone `.blend`, `.fbx`, and textures into an immutable checkpoint folder outside the active working folder and record `sha256sum` hashes in `MANIFEST.sha256`.
 2. **Audit the edit mask programmatically:** After each pass, compare vertex positions, UV coordinates, vertex group weights, and object names on every mesh **outside** the pass's allowed edit mask (`0` unexpected changes).
 3. **Capture visual proof at identical framing:** Render a before-vs-after composite from locked orthographic/telephoto cameras plus a raking-light matte clay pass (zero textures, harsh side light) to reveal subtle pinching, faceting, or split-normal seams before locking the milestone.
+
+### Custom-Property Pivot Handoffs
+
+When a detached sub-part (ear, tail segment, eyelid, jaw, or hinged accessory) must survive retopology, cleanup, or re-import without shifting its joint origin, store its pivot coordinates and primary axis as Blender custom properties on the object before modifying topology:
+
+- Record the pivot origin and aim/roll axis vectors together with their coordinate space (for example, `pivot_origin`, `pivot_axis`, and `pivot_space` set to `'world'` or `'local'`).
+- Read those stored properties during rigging (Stage 3D) to place bone heads, tails, and rolls deterministically rather than re-estimating centers from modified bounding boxes or vertex subsets.
+- Preserve custom properties across intermediate `.blend` milestones and confirm they remain unchanged during the pass edit-mask audit; when passing data through FBX to downstream tools, enable custom-property export (`use_custom_props=True`) or re-apply them from the milestone manifest.
 
 ## 2. Common Raw-Sculpt & AI-Mesh Traps and Exact Fixes
 

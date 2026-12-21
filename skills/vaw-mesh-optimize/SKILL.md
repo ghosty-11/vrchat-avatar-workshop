@@ -23,15 +23,16 @@ Never run blind global **Decimate** on a character head, hands, or deforming lim
 2. **Protect critical regions first:**
    - Lock facial eye/lid/lash/mouth/viseme loops, neck-join rim vertices, and sharp silhouette edges.
    - Preserve concentric joint hinge rings (`>= 3` loops on elbows, knees, armpit U-gussets, wrists, knuckles, ankles, and diagonal pelvic briefs per [vaw-humanoid-topology](../vaw-humanoid-topology/SKILL.md)).
-   - Protect UV island seams and tight garment-clearance borders (waistbands, cuffs, garters, collars).
+   - Protect UV island seams, custom split-normal edges, sharp/crease-marked edges (never dissolve or collapse them unless re-baking normals), and tight garment-clearance borders (waistbands, cuffs, garters, collars).
 3. **Reduce structurally, largest non-critical budgets first:**
-   - Dissolve redundant parallel edge rings on broad hair ribbons, smooth coats, sleeves, leg warmers, and flat hidden interior faces (plantar sole interiors, interior scalp caps beneath hair) rather than triangulating surfaces.
+   - Dissolve redundant interior edge rings on broad hair ribbons, smooth coats, sleeves, leg warmers, and flat hidden interior faces (plantar sole interiors, interior scalp caps beneath hair) only when adjacent face normals stay within a low dihedral-angle threshold rather than blindly stepping by N, keeping quads intact instead of triangulating surfaces.
    - Maintain **`>= 92%` overall quads** (`>= 95%` on deforming skin, clothing, ears, and tails) and **`0` valence `>= 6` star poles** on bending creases.
    - Re-evaluate and verify every relative shape key (`blink`, `visemes`, facial expressions, garment drapes) on the reduced topology; never transfer deltas by stale vertex index.
 4. **Verify quantitative fidelity before leaving Blender:**
    - Bidirectional BVH surface distance vs. the frozen beauty master: target **`<= 0.15 mm` median** and **`<= 0.60 mm` P95** across hero meshes.
    - Front silhouette IoU **`>= 99.5%`** at matched orthographic framing.
    - **`0`** non-manifold edges, winding errors, UV overlaps, or closed-eye/drape clipping regressions.
+   - Garment and pose clearance vs. the frozen beauty master: **`0 mm` new interpenetration or clearance regression** across critical overlap and pose zones.
    - Export FBX with explicit smoothing groups (`mesh_smooth_type='SMOOTH_GROUP'` on Blender 5.x; `'FACE'` fallback on Blender 4.x) so Unity's **Blend Shape Normals = Calculate + Legacy** succeeds with zero missing-smoothing-group warnings or normal drift.
 
 ## 2. Unity Non-Destructive Optimization Ladder (NDMF)
